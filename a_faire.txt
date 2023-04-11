@@ -1,0 +1,20 @@
+Dans site : 
+
+- ajouter connexion au formulaire d'authentification
+	-> formulaire sécurisé
+
+- ajouter cookies ( possibilité de fond blanc ou noir) + connexion rester connecter
+
+- factorisation des fonctions -> header, footer + nutrition et fitness 
+
+- rajouter page accèssible que quand connecter -> 
+	catégorie mes recettes quand connecter en client
+	+ compte admin qui peut rajouter des recettes 
+
+
+
+Pour rapport : 
+
+- diagramme des bases de données (version uml) + modèle relationnel
+
+- expliquer utilisation php
