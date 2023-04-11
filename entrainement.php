@@ -50,7 +50,7 @@
     <main>
         <div id="sections">
             
-            <a class ="sport" href="muscu.html">
+            <a class ="sport" href="muscu.php">
                 <div class="titre"><h1>Musculation</h1></div>
                 <div class="présantation">
                     <p>La partie muscultion est découpé par groupes musculaires. Nous présentons quelques exercices importants pour chaque muscle ou groupe musculaire.
@@ -58,14 +58,14 @@
                 </div>
             </a>
 
-            <a class="sport" href="fitness.html">
+            <a class="sport" href="fitness.php">
                 <div class="titre"><h1>Fitness</h1></div>
                 <div class="présantation">
                     <p>Sur cette page vous trouverez des exercices de remise en forme, d'entretient musculaire et de souplesse articulaire.</p>
                 </div>
             </a>
             
-            <a class="sport" href="cardio.html">
+            <a class="sport" href="cardio.php">
                 <div class="titre"><h1>Cardio</h1></div>
                 <div class="présantation">
                     <p>La première partie est un condensé d'exercices réalisables depuis chez vous.</p>
