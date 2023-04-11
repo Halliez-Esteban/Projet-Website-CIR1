@@ -14,15 +14,15 @@
 </head>
 <body>
     <header>
-        <a href="index.html" class="img-accueil">
+        <a href="index.php" class="img-accueil">
             <img src="image_acc/accueil.png" alt="accueil" />
         </a>
 
-        <a class="pages page1" href="entrainement.html">
+        <a class="pages page1" href="entrainement.php">
             Entrainement
         </a>
 
-        <a class="pages page2" href="recette.html">
+        <a class="pages page2" href="recette.php">
             Nutrition
         </a>
 
@@ -40,7 +40,7 @@
             <a href="#"><img src="image_acc/linkedin.png" alt="fa-linkedin-in" width="20" height="20"></a>
     
         </div>
-        <a id="connexion" href="connexion.html">
+        <a id="connexion" href="connexion.php">
             <i class="fa-solid fa-user"></i>
         </a>
     </header>

@@ -12,15 +12,15 @@
 </head>
 <body>
     <header id="top">
-        <a href="index.html" class="img-accueil">
+        <a href="index.php" class="img-accueil">
             <img src="image_acc/accueil.png" alt="accueil" />
         </a>
 
-        <a class="pages page1" href="entrainement.html">
+        <a class="pages page1" href="entrainement.php">
             Entrainement
         </a>
 
-        <a class="pages page2" href="recette.html">
+        <a class="pages page2" href="recette.php">
             Nutrition
         </a>
 
@@ -37,7 +37,7 @@
             <a href="#"><img src="image_acc/linkedin.png" alt="fa-linkedin-in" width="20" height="20"></a>
     
         </div>
-        <a id="connexion" href="connexion.html">
+        <a id="connexion" href="connexion.php">
             <i class="fa-solid fa-user"></i>
         </a>
     </header>
@@ -53,9 +53,9 @@
             <div class="blocks bloc_muscu">
                 <h1>Entrainements</h1>
                 <ul>
-                    <li><a href="muscu.html">Page musculation <i class="fa-sharp fa-solid fa-right-long"></i></a></li>
-                    <li><a href="fitness.html">Page fitness <i class="fa-sharp fa-solid fa-right-long"></i></a></li>
-                    <li><a href="cardio.html">Page cardio <i class="fa-sharp fa-solid fa-right-long"></i></a></li>
+                    <li><a href="muscu.php">Page musculation <i class="fa-sharp fa-solid fa-right-long"></i></a></li>
+                    <li><a href="fitness.php">Page fitness <i class="fa-sharp fa-solid fa-right-long"></i></a></li>
+                    <li><a href="cardio.php">Page cardio <i class="fa-sharp fa-solid fa-right-long"></i></a></li>
                 </ul>
                 <img src="image_acc/img_haltere1.jpg">
             </div>
@@ -63,10 +63,10 @@
             <div class="blocks bloc_nutri">
                 <h1>Nutrition</h1>
                 <ul>
-                    <li><a href="recette.html #entree">Entrées <i class="fa-sharp fa-solid fa-right-long"></i></a></li>
-                    <li><a href="recette.html #plats">Plats <i class="fa-sharp fa-solid fa-right-long"></i></a></li>
-                    <li><a href="recette.html #dessert">Desserts<i class="fa-sharp fa-solid fa-right-long"></i></a></li>
-                    <li><a href="recette.html #collation">Collation<i class="fa-sharp fa-solid fa-right-long"></i></a></li>
+                    <li><a href="recette.php #entree">Entrées <i class="fa-sharp fa-solid fa-right-long"></i></a></li>
+                    <li><a href="recette.php #plats">Plats <i class="fa-sharp fa-solid fa-right-long"></i></a></li>
+                    <li><a href="recette.php #dessert">Desserts<i class="fa-sharp fa-solid fa-right-long"></i></a></li>
+                    <li><a href="recette.php #collation">Collation<i class="fa-sharp fa-solid fa-right-long"></i></a></li>
                 </ul>
                 <img src="image_acc/nutri_tartines.jpg">
             </div>
@@ -81,7 +81,7 @@
                             vous trouverez de quoi alimenter vos programmes d'entrainements ainsi que des conseils.
                         <br> C'est pour cela que les entrainements sont découpés en plusieurs catégories. </p>
 
-                    <a href="entrainement.html">Accéder à la page</a>
+                    <a href="entrainement.php">Accéder à la page</a>
             </div>
             <div class="pres pres_nutri">
                         <h1>Nutrition</h1>
@@ -91,7 +91,7 @@
                             Cette partie nutrition vous propose des plats équilibrés adaptés à votre objectif, qu'il soit la prise de masse, la sèche ou plus simplement manger sainement.
                         </p>
 
-                    <a href="recette.html">Accéder à la page</a>
+                    <a href="recette.php">Accéder à la page</a>
                 <img class="image" src="image_acc/nutri_pancakes.jpg">
             </div>
         </div>
