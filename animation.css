@@ -1,0 +1,233 @@
+:root{
+--color1 : #00000d;
+--color2 : #152244;
+--color3 : #3a4785;
+--color4 : #6b6fce;
+--color5 : #a89cff;
+--bleu-violet: #5E3AD4;
+--noir-bannière: #050715;
+--bleu-foncé: #44299a;
+}
+
+
+@media only screen and (min-width: 1024px) {
+
+#scrollUp:hover{
+  background:linear-gradient(to top, rgb(115, 115, 115) ,rgb(190, 190, 190), rgb(234, 234, 234),white);
+  color: var(--bleu-violet);
+  border: solid 0.5px var(--bleu-violet);
+}
+/*------------------------------------------------------------------*/
+/*----------------------------  header  ----------------------------*/
+/*------------------------------------------------------------------*/
+
+a.img-accueil:hover, a.pages:hover{
+  animation-name: boing;
+  animation-duration: 0.2s;
+}
+
+a.pages:hover{
+  background:linear-gradient(to top, rgb(115, 115, 115) ,rgb(190, 190, 190), rgb(234, 234, 234),white);
+}
+
+a#connexion:hover{
+  background:linear-gradient(to top, rgb(115, 115, 115) ,rgb(190, 190, 190), rgb(234, 234, 234),white);
+  color: var(--color3);
+}
+
+
+.share-button:hover span{
+  transform: translateX(-101%);
+  transition-delay: .25s;
+  
+}
+  
+  
+.share-button:hover a{
+  opacity: 1;
+  transform: translateX(0);
+  
+}
+  
+.share-button a:nth-of-type(1){
+  transition-delay: 1s;
+  
+}
+  
+.share-button a:nth-of-type(2){
+  transition-delay: 0.8s;
+  
+}
+  
+.share-button a:nth-of-type(3){
+  transition-delay: 0.6s;
+  
+}
+  
+.share-button a:nth-of-type(4){
+  transition-delay: 0.4s;
+  
+}
+
+.share-button a:hover{
+  animation-name: shake;
+  animation-duration: .2s;
+}
+
+#connexion:hover{
+  animation-name: shake_mais_un_peu_moins;
+  animation-duration: .2s;
+}
+
+/*------------------------------------------------------------------*/
+/*------------------------------  footer  --------------------------*/
+/*------------------------------------------------------------------*/
+
+footer a:hover, footer a:hover img{
+  opacity:0.8;
+}
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  Accueil  ---------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+
+.blocks:hover img{
+  transform: scale(1.05);
+  animation-name: vanish_in;
+  animation-duration: .5s;
+  animation-fill-mode: forwards;
+}
+
+.blocks img{
+  transform: scale(1);
+  animation-name: vanish_out;
+  animation-duration: .5s;
+  animation-fill-mode: forwards;
+}
+
+.sujets .blocks li a:hover i{
+  animation-name: fleches;
+  animation-duration: .5s;
+  animation-fill-mode: forwards;
+}
+
+.sujets .blocks li a i{
+  animation-name: fleches_retour;
+  animation-duration: .3s;
+  animation-fill-mode: forwards;
+}
+
+
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-------------------------------  Musculation  -------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+.grp_muscle:hover{
+  transform: scale(1.05);
+  transition: .2s;
+}
+
+/*---------------------------------------------*/
+/*----------------- KEYFRAMES -----------------*/
+@keyframes shake{
+  from{
+    transform: rotate(0deg);
+  }
+  25%{
+    transform: rotate(-30deg);
+  }
+  75%{
+    transform: rotate(30deg);
+  }
+  to{
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes boing{
+  from{
+    transform: translateY(0)
+  }
+  50%{
+    transform: translateY(-4px);
+  }
+  to{
+    transform: translateY(0);
+  }
+}
+
+@keyframes shake_mais_un_peu_moins{
+  from{
+    transform: rotate(0deg);
+  }
+  25%{
+    transform: rotate(-20deg);
+  }
+  75%{
+    transform: rotate(20deg);
+  }
+  to{
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes vanish_in{
+  from{
+    opacity: 1;
+    z-index: 1;
+  }
+  to{
+    opacity: 0.1;
+    z-index: -1;
+  }
+}
+
+@keyframes vanish_out{
+  from{
+    opacity: 0.1;
+    z-index: -1;
+  }
+  to{
+    opacity: 1;
+    z-index: 1;
+  }
+}
+
+@keyframes fleches{
+  from{
+    transform: rotate(180deg);
+    translate: 0;
+  }
+  75%{
+    transform: rotate(0deg);
+    translate: 0;
+  }
+  to{
+    transform: rotate(0deg);
+    translate: 2vw;
+  }
+}
+
+@keyframes fleches_retour{
+  from{
+    transform: rotate(0deg);
+    translate: 3vw;
+  }
+  75%{
+    transform: rotate(-180deg);
+    translate: 2vw;
+  }
+
+  to{
+    transform: rotate(-180deg);
+    translate: 0deg;
+  }
+}
+
+}

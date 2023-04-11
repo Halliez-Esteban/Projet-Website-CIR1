@@ -1,0 +1,237 @@
+:root{ /*on definit les différentes couleurs utilisé sur la page*/
+    --color1 : rgb(0, 0, 13);
+    --color2 : rgb(21, 34, 68);
+    --color3 : rgb(58, 71, 133);
+    --color4 : rgb(107, 111, 206);
+    --color5 : rgb(168, 156, 255);
+    --bleu-violet: rgb(94, 58, 212);
+    --noir-banniere: rgb(5, 7, 21);
+    --bleu-fonce: rgb(68, 41, 154);
+	--vert-fonce: rgb(41, 154, 64);
+	--vert4 : rgb(107,206,108) ;
+	--vert5 : rgb(112, 241, 118);
+	--gris-fonce: rgb(204,204,204);
+	--gris-clair: rgb(238, 238, 238);
+
+}
+    
+
+/*------------------------------------------------------------------*/
+/*-----------------------------  Navi  -----------------------------*/
+/*------------------------------------------------------------------*/
+nav{ /*on définit la navigation comme une grille*/
+	background-color : var(--noir-banniere);
+	display : grid;
+	grid-template-columns: repeat(4, 1fr);
+	
+}
+
+nav>*{ /*on definit l'apparence des liens de navigation*/
+	border-top: solid white;
+	border-left: solid thin white;
+	border-right : solid thin white;
+	text-align: center;
+	padding : 4% 0%;
+	color: white;
+}
+
+/*------------------------------------------------------------------*/
+/*-----------------------------  Main  -----------------------------*/
+/*------------------------------------------------------------------*/
+
+main{ /*on définit le main comme une flexbox pour le responsive design*/
+	position : relative;
+	display : flex;
+	flex-direction : column;
+	flex-wrap : wrap;
+}
+
+div.categorie_repas{ /*on définit l'apparence des catégories de repas*/
+	font-size : 20px;
+	text-align : center;
+	padding : 2% 5%;
+	margin : 0% 5%;
+	width : 80%;
+	border-bottom : solid var(--gris-fonce);
+	border-top : solid var(--gris-fonce);	
+}
+
+#recette_complete{ /*on crée une séparation entre chaques recettes*/
+	border-bottom : solid var(--gris-clair);
+	width : 90%;
+	margin : 2% 5%;
+	overflow: hidden;
+}
+
+#pres_recette{ /*on definit comme grille la presentation de la recette pour position l'iconne de prise masse*/
+	position : relative;
+	display: grid;
+	grid-template-columns: 80% 20%;
+	grid-template-rows: 100px;
+}
+
+h2.titre_recette{/*on definit l'emplacement du titre dans la grille et on le centre*/
+	grid-column: 1/2;
+	margin: auto;
+}
+
+#pres_recette i{/*on definit l'emplacement de l'icon dans la grille et on le centre*/
+	grid-column: 2/3;
+	margin: auto;
+}
+
+.image_recette{ /*on définit la taille et la position de l'image correspondante à chaque recette*/
+	width : 85%;
+	height : auto; 
+	margin : 0% auto;
+}
+
+#carac_recette{ /*on definit comme grille les caractéristiques de la recette afin de facilier le responsive design*/
+	width : 100%; 
+	display : grid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-rows: 100px;
+}
+
+#carac_recette ul{ /*on definit l'emplacement des marqueurs de la liste*/
+	list-style-position : inside;
+}
+
+#val_nutri{ /*on definit l'apparence du tableau des valeurs nutritives*/
+	border-radius : 15px;
+	background-color: var(--vert4);
+	color : white;
+	margin: auto;
+	border-collapse: collapse; /*on enlève l'écart entre les différentes cases du tableau*/
+}
+
+#val_nutri th , td{ /*on crée des bordures entre chaques types d'éléments nutritifs*/
+	border-left: solid medium white;
+	border-right: solid medium white;
+}
+
+#val_nutri tr{ /*on aligne au centre les titres*/
+	text-align : center;
+}
+
+.param_recette{ /*on définit la largeur des paramètres de la recette*/
+	width : 100%;
+	margin: auto;
+}
+
+.titre_val_nutr{ /*on definit la couleur du titre du tableau val_nutri*/
+	color : black; 
+}
+
+#ingredient{/*on définit l'apparence et la largeur de l'aside ingredient*/
+	border: solid thin var(--vert5);
+	background-color: var(--vert5);
+	border-radius : 15px;
+	margin: 3%;
+	padding : 1% 5%;
+	text-align : center;
+}
+#ingredient ul{ /*on définit l'apparence de la liste des ingrédients*/
+	text-align : left;
+	list-style-position : inside;
+	line-height : 25px;
+	margin-left: 10px;
+}
+
+#nb_personne{ /*on définit l'apparence de la bulle donnant la proportion*/
+	text-align :center;
+	border : solid thin white;
+	border-radius: 20px;
+	padding : 1%;
+	background-color : white;
+	width : 95%;
+}
+
+
+#preparation{/*on définit l'apparence et la largeur de la section preparation*/
+	color : white;
+	background-color: var(--vert-fonce);
+	border-radius: 15px;
+	padding : 3% 6%;
+	margin : 3%; 
+}
+	
+#preparation ol{ /*on définit l'ecartement des lignes de la liste preparation*/
+	text-align : left;
+	padding : 0% 2%;
+	line-height : 25px;
+}
+
+
+
+
+
+
+/*-------Media Query pour petit téléphone--------*/
+@media only screen and (max-width:375px){ /*on supperpose deux caractéristiques de la recette sur un téléphone trop petit*/
+	#carac_recette{
+		width : 100%; 
+		grid-template-columns: 1fr;
+		grid-template-rows: 50% 50%;
+	}
+}
+
+
+/*--------Media Query pour Ordinateur et tablette---------*/
+
+@media only screen and (min-width:768px){
+	main{
+		display: block; /*on modifie le display du main qu'on avait definit en flexbox pour utiliser une grille*/
+	}
+	
+	#recette_complete{
+		display : grid;/*on definit les sections recette_complète comme une grille pour situer les éléments à l'intérieur*/
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: 100px 200px auto;
+	}
+	
+	.pres_recette{/*on place la presentation de la recette dans la grille*/
+		grid-column: 1/2;
+		grid-row: 1/2;
+	}
+	
+	.image_recette{/*on place l'image dans la grille et on l'empeche de depasser*/
+		grid-column: 2/3;
+		grid-row : 1/3 ;
+		max-height: 100%;
+	}
+
+	#carac_recette{/*on place les caractéristiques de la recette dans la grille et on redefinit la grille ou se trouve les paramètre et les valeurs nutritives*/
+		display: grid;
+		grid-template-columns: 100%;
+		grid-template-rows: repeat(2,100px);
+		grid-column : 1/2;
+		grid-row : 2/3;
+		width : 100%;
+		align-content : center;
+	}
+
+	.param_recette{ /*on adapte la largeur des paramètres de la recette*/
+		font-size : 125%;
+		width : 100%;
+	}
+
+	#val_nutri{/*on adapte la largeur des valeurs nutritives de la recette*/
+		font-size : 125%;
+		width : 90%;
+		margin: auto;
+	}
+
+	
+	#ingredient{/*on place les ingredients dans la grille et on adapte la taille de police*/
+		grid-column: 1/2;
+		grid-row : 4/5;
+		font-size : 125%;
+	}
+
+	#preparation{/*on place la preparation dans la grille et on adapte la taille de police*/
+		grid-column: 2/3;
+		grid-row: 4/5;	
+		font-size : 125%;
+	}
+ }
