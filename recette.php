@@ -21,11 +21,17 @@
         <a class="pages page1" href="entrainement.php">
             Entrainement
         </a>
-
-        <a class="pages page2" href="recette.php">
-            Nutrition
+		<?php
+		//si l'utulisateur est connecter 
+		//on affiche le bouton 
+		?>
+		<a class="pages page2" href="ajou_recette.php">
+		Ajouter une recette
         </a>
 
+		<?php
+		//}
+		?>
 
         <div class="share-button">
 
