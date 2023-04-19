@@ -60,6 +60,7 @@ function fact_footer(){
                        <a href="#">BARTKOWIAK Louis</a><br>
                        <a href="#">CADILHAC Alexandre</a><br>
                        <a href="#">HALILA Nada</a><br>
+                       <a href="#">HALLIEZ Esteban</a><br>
 
                     </p>
                  </div>
