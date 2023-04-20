@@ -64,8 +64,8 @@ footer{
     position: fixed;
     right: 10px;
     bottom: 20px;
-    background: var(--bleu-violet);
-    border: solid 0.5px var(--bleu-violet);
+    background: var(--color3);
+    border: solid 0.5px var(--color3);
     width: 30px;
     height: 30px;
     border-radius: 50%;
