@@ -48,8 +48,8 @@
 
 		<div class="categorie_repas"><h1>Entrée</h1></div> <!--on affiche la catégorie de repas-->
 		<?php
-		require_once("test.php");
-		affichage_recette('Entrée','nutri_pancakes_myrtilles.png','recette_de_base');
+		require_once("affichage_recette.php");
+		affichage_recette('Entrée','nutri_pancakes_myrtilles.png',"recette_de_base");
 		?>
 		<section id="recette_complete"><!--on définit où commence la recette qui est une section de la page-->
 			<div id="pres_recette"><!--un div qui contient la presentation de la recette-->

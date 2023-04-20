@@ -5,9 +5,9 @@
 		    require("conn.php");               
 			        
 			//Compléter ICI
-			$req =$conn->prepare("INSERT INTO recette (type, nom, portion, heure,minute,ingredient,preparation,difficulte) VALUES (:type, :nom, :portion, :heure,:minute,:ingredient,:preparation,:difficulte) ");//Préparer la requete
+			$req =$conn->prepare("INSERT INTO recette (type, nom, portion,heure,minute,ingredient,preparation,difficulte) VALUES (:type, :nom, :portion, :heure,:minute,:ingredient,:preparation,:difficulte) ");//Préparer la requete
             $req->execute(array(
-                ':type'=> $_POST['type'],
+                ':types'=> $_POST['type'],
                  ':nom'=> $_POST['nom'],
                  ':portion'=> $_POST['nombre'],
                  ':heure'=> $_POST['heures'],

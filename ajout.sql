@@ -33,7 +33,6 @@ CREATE TABLE `recette` (
   `type` varchar(100) NOT NULL,
   `nom` varchar(100) NOT NULL,
   `portion` int(11) NOT NULL,
-  `heure` int(11) NOT NULL,
   `minute` int(11) NOT NULL,
   `ingredient` text NOT NULL,
   `preparation` text NOT NULL,
