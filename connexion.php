@@ -1,3 +1,4 @@
+<?php session_start(); ?>
 <!DOCTYPE html>
 <html lang="fr">
 
@@ -47,17 +48,20 @@
 
     
         <main>
+        <?php
+        if(!(isset($_SESSION['Mail'])) && $_SESSION['Authentifié']=true){ ?>
             <div class="container1">
                 <div class="login-container">
                     <input id="item-1" type="radio" name="item" class="sign-in" checked><label for="item-1" class="item">Se Connecter</label>
                     <input id="item-2" type="radio" name="item" class="sign-up"><label for="item-2" class="item">S'Inscrire</label>
                     <div class="form">
                         <div class="sign-in-htm">
-
                             <div class="group">
-                                <input placeholder="Nom" type="text" class="input">
-                                <input placeholder="Mot de passe" type="password" class="input" data-type="password">
-                                <input type="submit" class="button" value="Se Connecter">
+                            <form name="connexion" action="inscription.php" method="POST">
+                                <input placeholder="Adresse Mail" type="text" name="Mail" class="input">
+                                <input placeholder="Mot de passe" type="password" name="Mdp" class="input" data-type="password">
+                                <input type="Submit" class="button" name="Connecter" value="Connecter">
+                            </form>
                             </div>
 
                             <div class="hr"></div>
@@ -66,24 +70,34 @@
                             </div>
                 
                         </div>
-                        
                         <div class="sign-up-htm">
                             <div class="group">
-                                <input placeholder="Nom" type="text" class="input">
-                                <input placeholder="Adresse mail "  type="text" class="input">
-                                <input placeholder="Mot de passe" type="password" class="input" data-type="password">
-                                <input placeholder="Répéter le mot de passe" type="password" class="input" data-type="password">
-                                <input type="submit" class="button" value="S'inscrire">
+                            <form name="inscription" action="inscription.php" method="POST">
+                                <input name="nom" required pattern="[a-zA-Zéèêàùûï]+"placeholder="Nom" type="text" class="input">
+                                <input name="email" required pattern="[a-zA-Z0-9.]+@[a-z0-9A-Z.]+" placeholder="Adresse mail " type="text" class="input">
+                                <input name="mdp" required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" placeholder="Mot de passe" type="password" class="input" data-type="password">
+                                <input name="mdp2" required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" placeholder="Répéter le mot de passe" type="password"  class="input" data-type="password">
+                                <input type="Submit" name="S'inscrire" class="button" value="S'inscrire">
+                            </form>
+                            <CENTER><p> Veillez à entrer un mot de passe robuste : majuscule, minuscule, chiffre ! </p></CENTER>
                             </div>
                             <div class="hr"></div><!--on fait une délimitation entre les cases à remplir et l'option "Vous avez déjà un compte?"-->
                             <div class="footer">
-                                <label for="item-1">Avez vous déjà un compte??</label>
+                                <label for="item-1">Avez vous déjà un compte ?</label>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-
+        <?php } 
+        else{ ?>
+        <div class="group">
+            <form name="deconnexion" action="inscription.php" method="POST">
+                <input type="Submit" name="Déconnexion" class="button" value="Déconnexion">;
+            </form>
+        </div>
+        <?php 
+        } ?>
         </main>
     
         <footer>
