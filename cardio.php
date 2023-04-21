@@ -20,7 +20,7 @@
             <i class="fa-solid fa-arrow-up"></i>
         </a>
         
-<!--on a réutilisé les mêmes nom des classes pour pouvoir utuliser le meme css de page index "style.css"-->
+<!--on a réutilisé les mêmes nom des classes pour pouvoir utiliser le meme css de page index "style.css"-->
     <h1 class="catégorie">Cardio</h1>
     <div id="presentation_cardio">
 
