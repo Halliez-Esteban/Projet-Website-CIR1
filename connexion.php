@@ -16,37 +16,11 @@
 </head>
 
 <body>
-    <header>
-        <a href="index.php" class="img-accueil">
-            <img src="image_acc/accueil.png" alt="accueil" >
-        </a>
+<?php
+    require_once("header_footer.php");
+    echo fact_header();
+?>
 
-        <a class="pages page1" href="entrainement.php">
-            Entrainement
-        </a>
-
-        <a class="pages page2" href="recette.php">
-            Nutrition
-        </a>
-
-
-        <div class="share-button">
-
-            <span><i class="fas fa-share-alt"></i> Share!</span>
-        
-            <a href="#"><img src="image_acc/facebook.png" alt="facebook" width="20" height="20"></a>
-            
-            <a href="#"><img src="image_acc/twitter.png" alt="twitter" width="20" height="20"></a>
-
-            <a href="#"><img src="image_acc/instagram.png" alt="instagram" width="20" height="20"></a>
-    
-            <a href="#"><img src="image_acc/linkedin.png" alt="linkedin" width="20" height="20"></a>
-    
-        </div>
-
-    </header>
-
-    
         <main>
         <?php
         if(!(isset($_SESSION['Mail'])) && $_SESSION['Authentifié']=true){ ?>
@@ -99,38 +73,11 @@
         <?php 
         } ?>
         </main>
-    
-        <footer>
-            <div class="container">
-                    <div class="member">
-                        <h3>Member</h3>
-                        <p>
-                           <a href="#">COPPIN Léa</a><br>
-                           <a href="#">BARTKOWIAK Louis</a><br>
-                           <a href="#">CADILHAC Alexandre</a><br>
-                           <a href="#">HALILA Nada</a><br>
-    
-                        </p>
-                     </div>
-                     <div class="about">
-                        <h3>Extra</h3>
-                        <p>
-                            Remerciements : <a href="#">Aude RUISI </a> Pour ses photos gastronomiques<br>
-                        </p>
-                    </div>
-            </div>
-                    <div class="text">
-                        <h3>Description</h3>
-                        <p>Un site web créé par un groupe d'étudiants. Afin de donner des informations, des exercices ou des idées de repas dans tous les domaines de cardio, muscule ou bien-être.</p>                    </div>
-                    <div class="social">
-                        <a href="#"><img src="image_acc/facebook.png" alt="facebook"></a>
-                        <a href="#"><img src="image_acc/twitter.png" alt="twitter"></a>
-                        <a href="#"><img src="image_acc/instagram.png" alt="instagram"></a>
-                        <a href="#"><img src="image_acc/linkedin.png" alt="linkedin"></a>
-                    </div>
-                
-        </footer>
-    
-    </body>
-    
+
+<?php
+    echo fact_footer();
+?>
+</body>
+
+
 </html>

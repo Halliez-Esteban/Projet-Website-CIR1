@@ -131,7 +131,7 @@ h2.titre_recette{/*on definit l'emplacement du titre dans la grille et on le cen
 	padding : 1% 5%;
 	text-align : center;
 }
-#ingredient ul{ /*on définit l'apparence de la liste des ingrédients*/
+#ingredient #liste_ingredient{ /*on définit l'apparence de la liste des ingrédients*/
 	text-align : left;
 	list-style-position : inside;
 	line-height : 25px;
@@ -156,7 +156,7 @@ h2.titre_recette{/*on definit l'emplacement du titre dans la grille et on le cen
 	margin : 3%; 
 }
 	
-#preparation ol{ /*on définit l'ecartement des lignes de la liste preparation*/
+#preparation #liste_etape{ /*on définit l'ecartement des lignes de la liste preparation*/
 	text-align : left;
 	padding : 0% 2%;
 	line-height : 25px;

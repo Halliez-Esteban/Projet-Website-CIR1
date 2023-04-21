@@ -13,38 +13,22 @@
     <script src="https://kit.fontawesome.com/60f13ba714.js" crossorigin="anonymous"></script>
 </head>
 <body>
-    <header>
-        <a href="index.php" class="img-accueil">
-            <img src="image_acc/accueil.png" alt="accueil" />
-        </a>
-
-        <a class="pages page1" href="entrainement.php">
-            Entrainement
-        </a>
-
-        <a class="pages page2" href="recette.php">
-            Nutrition
-        </a>
-
-
-        <div class="share-button">
-
-            <span><i class="fas fa-share-alt"></i> Share!</span>
-        
-            <a href="#"><img src="image_acc/facebook.png" alt="fa-facebook-f" width="20" height="20"></a>
-            
-            <a href="#"><img src="image_acc/twitter.png" alt="fa-twitter" width="20" height="20"></a>
-
-            <a href="#"><img src="image_acc/instagram.png" alt="fa-instagram" width="20" height="20"></a>
     
-            <a href="#"><img src="image_acc/linkedin.png" alt="fa-linkedin-in" width="20" height="20"></a>
-    
-        </div>
-        <a id="connexion" href="connexion.php">
-            <i class="fa-solid fa-user"></i>
+<?php
+    require_once("header_footer.php");
+    echo fact_header();
+?>
+<?php
+		//si l'utulisateur est connecter 
+		//on affiche le bouton 
+		?>
+		<a class="pages page2" href="ajou_recette.php">
+		Ajouter une recette
         </a>
-    </header>
 
+		<?php
+		//}
+		?>
 	
 	<nav>
 		<a href="#entree" class="nav_entre"> Entrées </a> <!--on définit la navigation-->
@@ -63,77 +47,10 @@
     <div id="entree"><!--on definit la catégorie de repas-->
 
 		<div class="categorie_repas"><h1>Entrée</h1></div> <!--on affiche la catégorie de repas-->
-
-		<section id="recette_complete"> <!--on définit où commence la recette qui est une section de la page-->
-			
-			<div id="pres_recette"> <!--un div qui contient la presentation de la recette-->
-	    		<h2 class="titre_recette">Pancakes myrtilles cuits au four</h2> <!--titre de la recette-->
-			</div>
-
-			<img src="image_acc/nutri_pancakes_myrtilles.png" alt="image pancakes myrtilles" class="image_recette"><!--image du plat que permet de faire la recette-->
-
-			<div id="carac_recette"> <!--on définit les caractéristiques de la recette-->
-
-		  	  <ul class="param_recette"> <!--on crée une liste de ses paramètres, le temps à la mettre, sa difficulté et pour combien de portions-->
-			    	<li> Temps de préparation : 30min</li>
-			    	<li> Difficulté : Facile</li>
-                	<li> Portion(s) : 4 personnes</li>
-		   		</ul>
-				
-
-		    	<table id="val_nutri"> <!--on crée un tableau contenant les valeurs nutritives de la recette-->
-			    	<caption class="titre_val_nutr"> Valeur Nutritive : </caption> <!--le titre du tableau-->
-			    	
-					<tr> <!--les titres des colonnes du tableau : les types de valeurs nutritionnelles recherchées-->
-			    		<th>KCAL </th>
-			    		<th>Protéines </th>
-			    		<th>Matières Grasses </th>
-			    	</tr>
-
-			    	<tr> <!--les contenus des types de valeur nutritives-->
-			    		<td>416</td>
-			    		<td>21g</td>
-			    		<td>16g</td>
-			    	</tr>
-		    	</table>
-	    	</div>
-
-	    	 
-		   	<aside id="ingredient"> <!--les ingrédients qui seront sur le coté dans la version pc-->
-		    	<h4> Ingredients </h4>	<!--le titre de la catégorie-->
-		    	<div id="nb_personne"> 4 Personnes </div> <!--le nombre de portions pour lesquels on utilise ses ingrédients-->
-		
-		    	<ul> <!--la liste non ordonnées des différents éléments-->
-			    	<li>120g de  </li>
-					<li>90g de farine </li>
-		    		<li>35g de  </li>
-		    		<li>2,5 c.à.c. de levure chimique  </li>
-			    	<li>0,25 c.à.c. de bicarbonate de soude</li>
-	    			<li>0,25 c.à.c. de sel fin </li>
-					<li>120g de yaourt à la grecque 0%</li>
-					<li>2 c.à.s de </li>
-					<li>2 oeufs</li>
-					<li>150 de myrtilles surgelées</li>
-					<li>30g d'amandes effilées</li>
-				</ul>
-		
-		    </aside>
-	
-	
-		    <section id="preparation"> <!--la section preparation, section de la page -->
-		    	<h3> Preparation </h3> <!--titre de la section-->
-	
-		    	<ol> <!--liste ordonnées des étapes à réaliser-->
-			    	<li> Mélanger la purée de citrouille, la glace, l’eau, la whey, le café instantané, les épices et le sel</li>
-			    	<li>Mixer jusqu'à obtenir une consistence lisse et crémeuse </li>
-					<li>Verser dans un verre, vous pouvez le garnir de chantilly </li>
-		    		<li> Dégustez </li>
-		    	</ol>
-	
-	    	</section> <!--id=preparation-->
-		</section> <!--class=recette complete-->
-
-
+		<?php
+		require_once("affichage_recette.php");
+		affichage_recette('Entrée','nutri_pancakes_myrtilles.png',"recette_de_base");
+		?>
 		<section id="recette_complete"><!--on définit où commence la recette qui est une section de la page-->
 			<div id="pres_recette"><!--un div qui contient la presentation de la recette-->
 				<h2 class="titre_recette"> Porridge Chocolat-Cacahuète-Banane</h2> <!--titre de la recette-->
@@ -750,34 +667,8 @@
 	</main>
 
 
-	<footer>
-        <div class="container">
-                <div class="member">
-                    <h3>Member</h3>
-                    <p>
-                       <a href="#">COPPIN Léa</a><br>
-                       <a href="#">BARTKOWIAK Louis</a><br>
-                       <a href="#">CADILHAC Alexandre</a><br>
-                       <a href="#">HALILA Nada</a><br>
-
-                    </p>
-                 </div>
-                 <div class="about">
-                    <h3>Extra</h3>
-                    <p>
-						Remerciements : <a href="#">Aude RUISI </a> Pour ses photos gastronomiques<br>
-                    </p>
-                </div>
-        </div>
-                <div class="text">
-                    <h3>Description</h3>
-                    <p>Un site web créé par un groupe d'étudiants. Afin de donner des informations, des exercices ou des idées de repas dans tous les domaines de cardio, muscule ou bien-être.</p>                </div>
-                <div class="social">
-                    <a href="#"><img src="image_acc/facebook.png"></a>
-                    <a href="#"><img src="image_acc/twitter.png"></i></a>
-                    <a href="#"><img src="image_acc/instagram.png"></i></a>
-                    <a href="#"><img src="image_acc/linkedin.png"></i></a>
-                </div>
-            
-    </footer>
+<?php
+    echo fact_footer();
+?>
+</body>
 </html>
