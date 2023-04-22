@@ -1,17 +1,18 @@
 <?php 
 
-function affichage_recette($categorie, $img, $database){
+function affichage_recette($categorie, $img, $table){
     try{
         
         $servername ='localhost'; 
 	    $username ='root'; 
-	    $password ='root'; 
+	    $password ='root';
+		$database = 'projet_sem2';
 	
 	    $conn = new PDO("mysql:host=$servername;dbname=$database", $username, $password);
 	    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION); 
 	
 
-        $reqPrep= "SELECT * FROM recette_de_base WHERE Categorie=$categorie";//La requere SQL: SELECT
+        $reqPrep= "SELECT * FROM $table WHERE Nom=$categorie";//La requere SQL: SELECT
         $req = $conn->prepare($reqPrep);//Préparer la requete
         $req->execute();//Executer la requete
     

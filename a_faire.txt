@@ -19,3 +19,6 @@ Pour rapport :
 - diagramme des bases de données (version uml) + modèle relationnel
 
 - expliquer utilisation php
+
+Pour Base de données :
+ - nom prenom login mail mdp
