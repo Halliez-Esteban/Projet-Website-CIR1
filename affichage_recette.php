@@ -12,7 +12,7 @@ function affichage_recette($categorie, $img, $table){
 	    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION); 
 	
 
-        $reqPrep= "SELECT * FROM $table WHERE Nom=$categorie";//La requere SQL: SELECT
+        $reqPrep= "SELECT * FROM $table WHERE Categorie=$categorie";//La requere SQL: SELECT
         $req = $conn->prepare($reqPrep);//Préparer la requete
         $req->execute();//Executer la requete
     
