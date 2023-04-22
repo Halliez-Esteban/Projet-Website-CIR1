@@ -53,7 +53,7 @@
                                 <input name="mdp2" required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" placeholder="Répéter le mot de passe" type="password"  class="input" data-type="password">
                                 <input type="Submit" name="S'inscrire" class="button" value="S'inscrire">
                             </form>
-                            <CENTER><p> Veillez à entrer un mot de passe robuste : majuscule, minuscule, chiffre ! </p></CENTER>
+                            <CENTER><p> Veillez à entrer un mot de passe robuste : 8+ caractères, majuscule, minuscule, chiffre ! </p></CENTER>
                             </div>
                             <div class="hr"></div><!--on fait une délimitation entre les cases à remplir et l'option "Vous avez déjà un compte?"-->
                             <div class="footer">

@@ -1,3 +1,26 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrainements</title>
+    <link rel="stylesheet" href="animation.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="entrainement.css">
+
+
+    <script src="https://kit.fontawesome.com/60f13ba714.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    
+<?php
+    require_once("header_footer.php");
+    echo fact_header();
+?>
+
+    <main>
+ 
  <?php
     session_start();
     if(isset($_POST["S'inscrire"])){
@@ -52,10 +75,10 @@
             }
             else{
                 $Mdp=$_POST["Mdp"];
-                $requeteSQL = "SELECT * FROM compte WHERE (Mail = '$email') AND (MDP='$Mdp')" ;
-                $requete=$conn->prepare($requeteSQL);
-                $requete->execute();
-                $rows2=$requete->rowCount();
+                $requeteSQL2 = "SELECT * FROM compte WHERE (MDP='$Mdp' AND Mail='$Mail')" ;
+                $requete2=$conn->prepare($requeteSQL2);
+                $requete2->execute();
+                $rows2=$requete2->rowCount();
                 if($rows2=1){
                     $_SESSION['Authentifié']=true;
                     $_SESSION['Mail']=$email;
@@ -76,3 +99,12 @@
         header("Location:logout.php");
     }
 ?>
+
+</main>
+
+<?php
+    echo fact_footer();
+?>
+</body>
+
+</html>
