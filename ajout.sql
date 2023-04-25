@@ -1,14 +1,13 @@
 -- phpMyAdmin SQL Dump
--- version 4.9.5
+-- version 5.1.2
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Apr 19, 2023 at 11:34 AM
+-- Generation Time: Apr 25, 2023 at 04:01 PM
 -- Server version: 5.7.24
--- PHP Version: 7.4.1
+-- PHP Version: 8.0.1
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
-SET AUTOCOMMIT = 0;
 START TRANSACTION;
 SET time_zone = "+00:00";
 
@@ -19,7 +18,7 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Database: `ajout`
+-- Database: `projet_sem2`
 --
 
 -- --------------------------------------------------------
@@ -30,13 +29,15 @@ SET time_zone = "+00:00";
 
 CREATE TABLE `recette` (
   `id` int(11) NOT NULL,
-  `type` varchar(100) NOT NULL,
+  `type` int(11) NOT NULL COMMENT '1 pour Entree\r\n2 pour Plat\r\n3 pour Dessert\r\n4 pour Collation',
   `nom` varchar(100) NOT NULL,
+  `Chemin_image` varchar(100) NOT NULL COMMENT 'chemin vers l''image',
   `portion` int(11) NOT NULL,
   `minute` int(11) NOT NULL,
   `ingredient` text NOT NULL,
   `preparation` text NOT NULL,
-  `difficulte` varchar(100) NOT NULL
+  `difficulte` int(11) NOT NULL COMMENT '1 pour Facile\r\n2 pour Moyen\r\n3 pour Difficile',
+  `Id_utilisateur` int(11) NOT NULL COMMENT 'identifiant de l''utilisateur ajoutant la recette'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
 --
@@ -47,7 +48,8 @@ CREATE TABLE `recette` (
 -- Indexes for table `recette`
 --
 ALTER TABLE `recette`
-  ADD PRIMARY KEY (`id`);
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `Id_utilisateur` (`Id_utilisateur`);
 
 --
 -- AUTO_INCREMENT for dumped tables
@@ -58,6 +60,16 @@ ALTER TABLE `recette`
 --
 ALTER TABLE `recette`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
+--
+-- Constraints for dumped tables
+--
+
+--
+-- Constraints for table `recette`
+--
+ALTER TABLE `recette`
+  ADD CONSTRAINT `recette_ibfk_1` FOREIGN KEY (`Id_utilisateur`) REFERENCES `compte` (`Id`);
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

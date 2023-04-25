@@ -26,6 +26,8 @@
                 <input type="radio" name="type" id="entree" value="E" /><label for="entree" required >Entrée</label>
                 <input type="radio" name="type" id="plat" value="P"/><label for="plats" required >Plats</label>
                 <input type="radio" name="type" id="dessert" value="D"/><label for="dessert" required >Dessert</label>
+                <input type="radio" name="type" id="collation" value="C"/><label for="collation" required >Collation</label>
+
                 
                 <hr>
                 <label for="nom"> Nom:</label><!--ecrire le nom du recette -->
@@ -119,6 +121,9 @@
     		}
     		closedir($dossier);
 		}
+
+
+
     ?>
 
 
