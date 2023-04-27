@@ -1,5 +1,6 @@
  <?php
     session_start();
+    //Inscription
     if(isset($_POST["S'inscrire"])){
         try{
             require("database.php");
@@ -37,6 +38,8 @@
             die("Erreur : " . $e->getMessage());
         }
     }
+
+    //Connexion
     if(isset($_POST["Connecter"])){
         try{
             require("database.php");
@@ -57,7 +60,7 @@
                 $requete->execute();
                 $rows2=$requete->rowCount();
                 if($rows2=1){
-                    $_SESSION['Authentifié']=true;
+                    $_SESSION['authentifie']=true;
                     $_SESSION['Mail']=$email;
                     header("Location:index.php");
                 }
@@ -72,6 +75,9 @@
             die("Erreur : " . $e->getMessage());
         }
     }
+
+    //Déconnexion
+
     if(isset($_POST["Déconnexion"])){
         header("Location:logout.php");
     }

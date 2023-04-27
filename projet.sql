@@ -40,7 +40,8 @@ CREATE TABLE `compte` (
 
 INSERT INTO `compte` (`Id`, `Nom`, `Mail`, `MDP`) VALUES
 (1, 'Halliez', 'esteban.halliez5@gmail.com', '1234'),
-(5, 'Halliez', 'esteban.halliez@student.junia.com', 'MotDePasse1');
+(5, 'Halliez', 'esteban.halliez@student.junia.com', 'MotDePasse1'),
+(2, 'Bartkowiak', 'bartkowiak.louis@student.junia.com', 'MotDePasse1');
 
 --
 -- Indexes for dumped tables

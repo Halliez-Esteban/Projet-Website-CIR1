@@ -17,7 +17,7 @@
 			else $difficulte = 3;
 
 			//on recupère l'identifiant de la personne actuellement connecté
-			$ReqPrep = "SELECT Id FROM compte WHERE Mail = $_SESSION['Mail']"
+			$ReqPrep = "SELECT Id FROM compte WHERE Mail = $_SESSION[Mail]";
 			$req = $conn->prepare($reqPrep);//Préparer la requete
         	$req->execute();//Executer la requete
            	$id_utilisateur = $req->fetchALL(PDO::FETCH_ASSOC);//récupération du résultat 
@@ -33,7 +33,7 @@
                  ':ingredient'=> $_POST['ingredient'],
                  ':preparation'=> $_POST['preparation'],
                  ':difficulte'=> $difficulte,
-				 ':chemin'=> ,//ajout du chemin vers l'image
+				 //':chemin'=> ,//ajout du chemin vers l'image
 				 ':id_utilisateur'=> $id_utilisateur['Id'] //ajout de l'id de l'utilisateur
 
 			));

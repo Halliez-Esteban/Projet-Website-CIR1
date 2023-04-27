@@ -14,21 +14,36 @@
 </head>
 <body>
     
-<?php
-    require_once("header_footer.php");
-    echo fact_header();
-?>
-<?php
-		//si l'utulisateur est connecter 
-		//on affiche le bouton 
-		?>
-		<a class="pages page2" href="ajou_recette.php">
-		Ajouter une recette
+<header id="top">
+        <a href="index.php" class="img-accueil">
+            <img src="image_acc/accueil.png" alt="accueil" />
         </a>
 
-		<?php
-		//}
-		?>
+        <a class="pages page1" href="entrainement.php">
+            Entrainement
+        </a>
+
+        <a class="pages page2" href="ajou_recette.php">
+            Ajouter recette
+        </a>
+
+        <div class="share-button">
+
+            <span><i class="fas fa-share-alt"></i> Share!</span>
+        
+            <a href="#"><img src="image_acc/facebook.png" alt="fa-facebook-f" width="20" height="20"></a>
+            
+            <a href="#"><img src="image_acc/twitter.png" alt="fa-twitter" width="20" height="20"></a>
+
+            <a href="#"><img src="image_acc/instagram.png" alt="fa-instagram" width="20" height="20"></a>
+    
+            <a href="#"><img src="image_acc/linkedin.png" alt="fa-linkedin-in" width="20" height="20"></a>
+    
+        </div>
+        <a id="connexion" href="connexion.php">
+            <i class="fa-solid fa-user"></i>
+        </a>
+    </header>
 	
 	<nav>
 		<a href="#entree" class="nav_entre"> Entrées </a> <!--on définit la navigation-->
@@ -92,6 +107,7 @@
 
 
 <?php
+	require_once("header_footer.php");
     echo fact_footer();
 ?>
 </body>

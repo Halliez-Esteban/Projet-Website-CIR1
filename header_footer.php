@@ -40,9 +40,20 @@ function fact_header(){
             <a href="#"><img src="image_acc/linkedin.png" alt="fa-linkedin-in" width="20" height="20"></a>
     
         </div>
+        <?php
+            if(!isset($_SESSION["authentifie"])){ // si l'utilisateur n'est pas authentifié ou n'est pas admin
+        ?>
         <a id="connexion" href="connexion.php">
             <i class="fa-solid fa-user"></i>
         </a>
+        <?php
+            }
+            else{
+            ?>
+                <a id="deconnexion" href="logout.php">Deconnexion</a>
+            <?php
+            }
+        ?>
     </header>
 
     <?php

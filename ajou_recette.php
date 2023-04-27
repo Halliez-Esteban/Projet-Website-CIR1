@@ -1,4 +1,11 @@
-
+<?php 
+session_start(); //Démarrer la session
+	if(!isset($_SESSION["authentifie"])){ // si l'utilisateur n'est pas authentifié ou n'est pas admin
+				// => redirection vers la page d'authentification TP5.php
+		header("Location:connexion.php");
+	}
+	else{
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -46,9 +53,6 @@
                         <option value="difficile">difficile</option>
                     </select>
 
-                <!-- <input type="radio" name="diff" id="facil" value="F" /><label for="facil" required >Facil</label>
-                <input type="radio" name="diff" id="moyen" value="M"/><label for="moyen" required >Moyen</label>
-                <input type="radio" name="diff" id="difficile" value="D"/><label for="difficile" required >Difficile</label> -->
                 
                 <hr>
                 <label>Temps de préparation :</label><!--entrer le temp de preparation en min-->
@@ -98,7 +102,7 @@
 				$uploadOk = 0;
 			}
 
-			//on enregistrr les images chargées dans un dossier"uploads"
+			//on enregister les images chargées dans un dossier"uploads"
 			if ($uploadOk == 0) {
 				echo "Le fichier n'a pas été uploadé.<br>";
 			} 
@@ -110,17 +114,19 @@
 					echo "Une erreur est survenue lors de l'upload du fichier.<br>";
 				}
     		}
+
+             // on affiche  toutes les images présentes dans le dossier "uploads"
+            if ($dossier = opendir('img_ajout/')) {
+                while (false !== ($entry = readdir($dossier))) {
+                    if ($entry != "." && $entry != "..") {
+                        echo "<img src='img_ajout/" . $entry . "'><br>";
+                    }
+                }
+                closedir($dossier);
+            }
 		}
 
-	    // on affiche  toutes les images présentes dans le dossier "uploads"
-		if ($dossier = opendir('img_ajout/')) {
-    		while (false !== ($entry = readdir($dossier))) {
-        		if ($entry != "." && $entry != "..") {
-            		echo "<img src='img_ajout/" . $entry . "'><br>";
-        		}
-    		}
-    		closedir($dossier);
-		}
+		
 
 
 
@@ -131,6 +137,7 @@
     </main>
 <?php
     echo fact_footer();
+    }
 ?>
 </body>
 </html>

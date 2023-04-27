@@ -23,7 +23,7 @@
 
         <main>
         <?php
-        if(!(isset($_SESSION['Mail'])) && $_SESSION['Authentifié']=true){ ?>
+        if(!(isset($_SESSION['Mail']) && $_SESSION['authentifie']==true)){ ?>
             <div class="container1">
                 <div class="login-container">
                     <input id="item-1" type="radio" name="item" class="sign-in" checked><label for="item-1" class="item">Se Connecter</label>
