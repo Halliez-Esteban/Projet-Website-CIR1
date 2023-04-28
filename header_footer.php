@@ -41,7 +41,7 @@ function fact_header(){
     
         </div>
         <?php
-            if(!isset($_SESSION["authentifie"])){ // si l'utilisateur n'est pas authentifié ou n'est pas admin
+            if(!isset($_SESSION["authentifie"])){ // si l'utilisateur n'est pas authentifié
         ?>
         <a id="connexion" href="connexion.php">
             <i class="fa-solid fa-user"></i>
