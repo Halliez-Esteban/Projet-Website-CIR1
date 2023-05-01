@@ -39,7 +39,7 @@ CREATE TABLE `compte` (
 -- Dumping data for table `compte`
 --
 
-INSERT INTO `compte` (`Id`, `Nom`, `Mail`, `MDP`) VALUES
+INSERT INTO `compte` (`Id`, `Nom`, `Prenom`, `Mail`, `MDP`) VALUES
 (1, 'Halliez', 'Estaban', 'esteban.halliez5@gmail.com', '1234'),
 (2, 'Halliez', 'Estaban', 'esteban.halliez@student.junia.com', 'MotDePasse1'),
 (3, 'Bartkowiak', 'Louis', 'bartkowiak.louis@student.junia.com', 'MotDePasse1');
