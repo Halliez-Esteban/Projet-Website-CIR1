@@ -18,7 +18,7 @@ main a {
     margin: auto;
     margin-top: 5%;
     max-width: 525px;
-    min-height: 670px;
+    min-height: 710px;
     position: relative;
     box-shadow: 0 12px 15px 0 rgba(0, 0, 0, .24), 0 17px 50px 0 rgba(0, 0, 0, .19);
 }
@@ -57,6 +57,7 @@ main a {
     transform: rotateY(180deg);
     backface-visibility: hidden;
     transition: all .4s linear;
+    
 }
 
 .sign-in,.sign-up {/*pour enlever le check point pour les inpute de tupe radio*/

@@ -19,10 +19,11 @@
             {
                 if($_POST['mdp']==$_POST['mdp2']){
                     $nom=$_POST['nom'];
+                    $prenom = $_POST['prenom'];
                     $email=$_POST['email'];
                     $MotDePasse=$_POST['mdp'];
-                    $req=$conn->prepare("INSERT INTO compte(Id,Nom,Mail,MDP) VALUES (?,?,?,?)");
-                    $req->execute(array(NULL,$nom,$email,$MotDePasse));
+                    $req=$conn->prepare("INSERT INTO compte(Id,Nom,Prenom,Mail,MDP) VALUES (?,?,?,?,?)");
+                    $req->execute(array(NULL,$nom,$prenom,$email,$MotDePasse));
                     
                     header("Location:connexion.php?Inscription Réussie");
                                 }
