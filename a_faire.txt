@@ -8,9 +8,11 @@ Dans site :
 - factorisation des fonctions ->  fitness 
 
 - rajouter page accèssible que quand connecter -> 
-	page mes recettes quand connecter en client -> formulaire d'ajout de recettes (page "mes recettes")
 	+ compte admin qui peut modifier des recettes 
 	si possiblite ajout de favoris dans recettes ou exercies
+
+- bouton favoris
+- page mon compte -> modif des infos
 
 
 

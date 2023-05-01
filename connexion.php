@@ -40,7 +40,7 @@
 
                             <div class="hr"></div>
                             <div class="footer">
-                                <a href="#">Mot de passe oublié ?</a>
+                                <a href="mdp_oublie.php">Mot de passe oublié ?</a>
                             </div>
                 
                         </div>

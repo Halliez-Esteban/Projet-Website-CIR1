@@ -75,7 +75,7 @@ main a {
     text-transform: uppercase;
 }
 
-.sign-in:checked+.item,.sign-up:checked+.item { /*on selectionne les 2 inpute de type radio 'ce connecter' et 'cree un compte' et on les donne la decoration suivante*/
+.sign-in:checked+.item,.sign-up:checked+.item { /*on selectionne les 2 inpute de type radio 'se connecter' et 'cree un compte' et on leur donne la decoration suivante*/
     color: #fff;
     border-color: #DF00FF;
 }
