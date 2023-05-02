@@ -57,7 +57,7 @@ session_start(); //Démarrer la session
                 <hr>
                 <label>Temps de préparation :</label><!--entrer le temp de preparation en min-->
                 <label for="minutes">Minutes :</label>
-                <input type="number" id="minutes" name="minutes" min="0" max="59" required>
+                <input type="number" id="minutes" name="minutes" min="0" required>
                 <br><br>
                 
                 <hr>
