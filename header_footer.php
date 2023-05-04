@@ -40,6 +40,7 @@ function fact_header(){
             <a href="#"><img src="image_acc/linkedin.png" alt="fa-linkedin-in" width="20" height="20"></a>
     
         </div>
+
         <a id="connexion" href="connexion.php">
             <i class="fa-solid fa-user"></i>
         </a>

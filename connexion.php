@@ -23,7 +23,7 @@
 
         <main>
         <?php
-        if(!(isset($_SESSION['Mail'])) && $_SESSION['Authentifié']=true){ ?>
+        if(!(isset($_SESSION['Mail']) && $_SESSION['authentifie']==true)){ ?>
             <div class="container1">
                 <div class="login-container">
                     <input id="item-1" type="radio" name="item" class="sign-in" checked><label for="item-1" class="item">Se Connecter</label>
@@ -40,7 +40,7 @@
 
                             <div class="hr"></div>
                             <div class="footer">
-                                <a href="#">Mot de passe oublié ?</a>
+                                <a href="mdp_oublie.php">Mot de passe oublié ?</a>
                             </div>
                 
                         </div>
@@ -48,6 +48,7 @@
                             <div class="group">
                             <form name="inscription" action="inscription.php" method="POST">
                                 <input name="nom" required pattern="[a-zA-Zéèêàùûï]+"placeholder="Nom" type="text" class="input">
+                                <input name="prenom" required pattern="[a-zA-Zéèêàùûï]+"placeholder="Prenom" type="text" class="input">
                                 <input name="email" required pattern="[a-zA-Z0-9.]+@[a-z0-9A-Z.]+" placeholder="Adresse mail " type="text" class="input">
                                 <input name="mdp" required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" placeholder="Mot de passe" type="password" class="input" data-type="password">
                                 <input name="mdp2" required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" placeholder="Répéter le mot de passe" type="password"  class="input" data-type="password">

@@ -23,6 +23,7 @@
  
  <?php
     session_start();
+    //Inscription
     if(isset($_POST["S'inscrire"])){
         try{
             require("database.php");
@@ -41,10 +42,11 @@
             {
                 if($_POST['mdp']==$_POST['mdp2']){
                     $nom=$_POST['nom'];
+                    $prenom = $_POST['prenom'];
                     $email=$_POST['email'];
                     $MotDePasse=$_POST['mdp'];
-                    $req=$conn->prepare("INSERT INTO compte(Id,Nom,Mail,MDP) VALUES (?,?,?,?)");
-                    $req->execute(array(NULL,$nom,$email,$MotDePasse));
+                    $req=$conn->prepare("INSERT INTO compte(Id,Nom,Prenom,Mail,MDP) VALUES (?,?,?,?,?)");
+                    $req->execute(array(NULL,$nom,$prenom,$email,$MotDePasse));
                     
                     header("Location:connexion.php?Inscription Réussie");
                                 }
@@ -60,6 +62,8 @@
             die("Erreur : " . $e->getMessage());
         }
     }
+
+    //Connexion
     if(isset($_POST["Connecter"])){
         try{
             require("database.php");
@@ -68,19 +72,19 @@
             $requete=$conn->prepare($requeteSQL);
             $requete->execute();
             $rows=$requete->rowCount();
-            if($rows = 0){
+            if($rows == 0){
                 echo "<CENTER><h2> Vous n'êtes pas inscrit, veuillez créer un compte</h2></CENTER>";
                 echo "<CENTER><img src=\"image_acc/Non_inscrit.jpg\" alt=\"Non Inscrit\" width=50% height=100% /></CENTER>";
                 header('Refresh: 3 ; connexion.php?Non Inscrit');
             }
             else{
                 $Mdp=$_POST["Mdp"];
-                $requeteSQL2 = "SELECT * FROM compte WHERE (MDP='$Mdp' AND Mail='$Mail')" ;
-                $requete2=$conn->prepare($requeteSQL2);
-                $requete2->execute();
-                $rows2=$requete2->rowCount();
-                if($rows2=1){
-                    $_SESSION['Authentifié']=true;
+                $requeteSQL = "SELECT * FROM compte WHERE (Mail = '$email') AND (MDP='$Mdp')" ;
+                $requete=$conn->prepare($requeteSQL);
+                $requete->execute();
+                $rows2=$requete->rowCount();
+                if($rows2==1){
+                    $_SESSION['authentifie']=true;
                     $_SESSION['Mail']=$email;
                     header("Location:index.php");
                 }
@@ -95,6 +99,33 @@
             die("Erreur : " . $e->getMessage());
         }
     }
+
+    if(isset($_POST["Forgot"])){
+        try{
+            require("database.php");
+            $email_test=$_POST["Mail"];
+            if($_POST["New_mdp1"] == $_POST["New_mdp2"]){
+                $requeteSQL = "UPDATE compte set MDP = ? WHERE Mail = '$email_test'" ;
+                $requete=$conn->prepare($requeteSQL);
+                $requete->execute(array($_POST["New_mdp1"]));
+                echo "<CENTER><h2> Mot de passe modifié </h2></CENTER>";
+                header('Refresh: 3 ; connexion.php?');
+            }
+            else{
+            echo "<CENTER><h2> Mots de passes différents </h2></CENTER>";
+            header('Refresh: 3 ; mdp_oublie.php');
+            }
+        }
+    
+        catch(Exception $e){
+        die("Erreur : " . $e->getMessage());
+        }
+        
+    }
+
+
+    //Déconnexion
+
     if(isset($_POST["Déconnexion"])){
         header("Location:logout.php");
     }

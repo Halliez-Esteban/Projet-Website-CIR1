@@ -30,6 +30,7 @@ SET time_zone = "+00:00";
 CREATE TABLE `compte` (
   `Id` int(11) NOT NULL,
   `Nom` varchar(64) NOT NULL,
+  `Prenom` varchar(64) NOT NULL,
   `Mail` varchar(64) NOT NULL,
   `MDP` varchar(64) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
@@ -38,9 +39,13 @@ CREATE TABLE `compte` (
 -- Dumping data for table `compte`
 --
 
-INSERT INTO `compte` (`Id`, `Nom`, `Mail`, `MDP`) VALUES
-(1, 'Halliez', 'esteban.halliez5@gmail.com', '1234'),
-(5, 'Halliez', 'esteban.halliez@student.junia.com', 'MotDePasse1');
+INSERT INTO `compte` (`Id`, `Nom`, `Prenom`, `Mail`, `MDP`) VALUES
+(1, 'Halliez', 'Estaban', 'esteban.halliez5@gmail.com', '1234'),
+(2, 'Halliez', 'Estaban', 'esteban.halliez@student.junia.com', 'MotDePasse1'),
+(3, 'Bartkowiak', 'Louis', 'bartkowiak.louis@student.junia.com', 'MotDePasse1'),
+(4, 'Halila', 'Nada', 'nada.halila@student.junia.com', 'Nadahalila1234'),
+(5, 'Halila', 'Nada', 'nada.emily@gmail.com', 'Nadahalila123');
+
 
 --
 -- Indexes for dumped tables
