@@ -27,8 +27,8 @@ session_start(); //Démarrer la session
 ?>
     <main>
 
-        <form  action="ajouter.php" method="post",enctype="multipart/form-data">
-            <fieldset style="width:50%;">
+        <form  action="ajouter.php" method="post" enctype="multipart/form-data" id="container_ajout_recette">
+            <fieldset class="formulaire_recette">
                 <label>Type :</label><!-- choisie le type de recette-->
                 <input type="radio" name="type" id="entree" value="1" /><label for="entree" required >Entrée</label>
                 <input type="radio" name="type" id="plat" value="2"/><label for="plats" required >Plats</label>
@@ -62,24 +62,26 @@ session_start(); //Démarrer la session
                 
                 <hr>
                 <label for="Ingredients"> Ingredients:</label><!--à revoir  --> 
-                <textarea name="ingredient" id="ing" rows="3" cols="33"></textarea>
+                <br>
+                <textarea name="ingredient" id="ing" rows="3" cols="33" class="recette_text"></textarea>
                 <hr>
 
                 <label for="Preparation"> Preparation:</label><!--à revoir  -->
-                <textarea name="preparation" id="prep" rows="3" cols="33"></textarea>
+                <br>
+                <textarea name="preparation" id="prep" rows="3" cols="33" class="recette_text"></textarea>
 
                 
                 <hr>
-                <label for="file">Sélectionnez une image à télécharger :</label>
-                <input type="file" name="file" id="file"><br>
-                <input type="submit" name="submit" value="Charger l'image">
+                <label for="file" class="formulaire_recette">Sélectionnez une image à télécharger :</label>
+                <input type="file" name="file" id="file" class="formulaire_recette"><br>
+                <input type="submit" name="submit" value="Charger l'image" class="formulaire_recette">
             </fieldset>
 
   
             
             
             <hr>
-            <input type="submit" name="Envoyer" Value="Envoyer le formulaire"/>
+            <input type="submit" name="Envoyer" Value="Envoyer le formulaire" class="formulaire_recette"/>
         </form>
     
 
