@@ -27,8 +27,8 @@ session_start(); //Démarrer la session
 ?>
     <main>
 
-        <form  action="ajouter.php" method="post">
-            <fieldset style="width:50%;">
+        <form  action="ajouter.php" method="post" id="container_ajout_recette">
+            <fieldset class="formulaire_recette">
                 <label>Type :</label><!-- choisie le type de recette-->
                 <input type="radio" name="type" id="entree" value="E" /><label for="entree" required >Entrée</label>
                 <input type="radio" name="type" id="plat" value="P"/><label for="plats" required >Plats</label>
@@ -48,9 +48,9 @@ session_start(); //Démarrer la session
                 <label>Difficulté :</label> <!-- selectionner la difficulté  le type de recette-->
                 <select name="diff" id="diff" required >
                         <option value="">--Merci de choisir la difficulté--</option>
-                        <option value="facil">Facile</option>
+                        <option value="facile">Facile</option>
                         <option value="moyen">Moyen</option>
-                        <option value="difficile">difficile</option>
+                        <option value="difficile">Difficile</option>
                     </select>
 
                 
@@ -62,22 +62,23 @@ session_start(); //Démarrer la session
                 
                 <hr>
                 <label for="Ingredients"> Ingredients:</label><!--à revoir  --> 
-                <textarea name="ingredient" id="ing" rows="3" cols="33"></textarea>
+                <br>
+                <textarea name="ingredient" id="ing" rows="3" cols="33" class="recette_text"></textarea>
                 <hr>
 
                 <label for="Preparation"> Preparation:</label><!--à revoir  -->
-                <textarea name="preparation" id="prep" rows="3" cols="33"></textarea>
+                <br>
+                <textarea name="preparation" id="prep" rows="3" cols="33" class="recette_text"></textarea>
 
                 
-                <hr>
             </fieldset>
 
-            <input type="file" name="file"><br>
-            <input type="submit" name="submit" value="Charger l'image">
+            <input type="file" name="file" class="formulaire_recette"><br>
+            <input type="submit" name="submit" value="Charger l'image" class="formulaire_recette">
             
             
             <hr>
-            <input type="submit" name="Envoyer" Value="Envoyer le formulaire"/>
+            <input type="submit" name="Envoyer" Value="Envoyer le formulaire" class="formulaire_recette"/>
         </form>
     <?php
 		//on exécute que lorsqu’on appuie sur le bouton nommé « Charger »
