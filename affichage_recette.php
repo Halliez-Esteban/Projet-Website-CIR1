@@ -19,6 +19,7 @@ function affichage_recette($categorie, $table){
         $resultat = $req->fetchALL(PDO::FETCH_ASSOC);//récupération du résultat 
 
         foreach($resultat as $index){
+			
             echo "<section id=\"recette_complete\">"; //<!--on définit où commence la recette qui est une section de la page-->
 			    echo "<div id=\"pres_recette\">"; //<!--un div qui contient la presentation de la recette-->
 				    echo "<h2 class=\"titre_recette\">$index[Nom]</h2>"; //<!--titre de la recette-->

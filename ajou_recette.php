@@ -27,13 +27,13 @@ session_start(); //Démarrer la session
 ?>
     <main>
 
-        <form  action="ajouter.php" method="post">
+        <form  action="ajouter.php" method="post",enctype="multipart/form-data">
             <fieldset style="width:50%;">
                 <label>Type :</label><!-- choisie le type de recette-->
-                <input type="radio" name="type" id="entree" value="E" /><label for="entree" required >Entrée</label>
-                <input type="radio" name="type" id="plat" value="P"/><label for="plats" required >Plats</label>
-                <input type="radio" name="type" id="dessert" value="D"/><label for="dessert" required >Dessert</label>
-                <input type="radio" name="type" id="collation" value="C"/><label for="collation" required >Collation</label>
+                <input type="radio" name="type" id="entree" value="1" /><label for="entree" required >Entrée</label>
+                <input type="radio" name="type" id="plat" value="2"/><label for="plats" required >Plats</label>
+                <input type="radio" name="type" id="dessert" value="3"/><label for="dessert" required >Dessert</label>
+                <input type="radio" name="type" id="collation" value="4"/><label for="collation" required >Collation</label>
 
                 
                 <hr>
@@ -48,9 +48,9 @@ session_start(); //Démarrer la session
                 <label>Difficulté :</label> <!-- selectionner la difficulté  le type de recette-->
                 <select name="diff" id="diff" required >
                         <option value="">--Merci de choisir la difficulté--</option>
-                        <option value="facil">Facile</option>
-                        <option value="moyen">Moyen</option>
-                        <option value="difficile">difficile</option>
+                        <option value="1">Facile</option>
+                        <option value="2">Moyen</option>
+                        <option value="3">difficile</option>
                     </select>
 
                 
@@ -70,67 +70,18 @@ session_start(); //Démarrer la session
 
                 
                 <hr>
+                <label for="file">Sélectionnez une image à télécharger :</label>
+                <input type="file" name="file" id="file"><br>
+                <input type="submit" name="submit" value="Charger l'image">
             </fieldset>
 
-            <input type="file" name="file"><br>
-            <input type="submit" name="submit" value="Charger l'image">
+  
             
             
             <hr>
             <input type="submit" name="Envoyer" Value="Envoyer le formulaire"/>
         </form>
-    <?php
-		//on exécute que lorsqu’on appuie sur le bouton nommé « Charger »
-
-		if(isset($_POST['submit'])) {
-    		$target_dir = "img_ajout/";
-    		$target_file = $target_dir . basename($_FILES["file"]["name"]);
-    		$uploadOk = 1;
-    		$imageFileType = strtolower(pathinfo($target_file,PATHINFO_EXTENSION));
-
-			// on Vérifie que le fichier est une image
-			$check = getimagesize($_FILES["file"]["tmp_name"]);
-			if($check === false) {
-				echo "Le fichier n'est pas une image.<br>";
-				$uploadOk = 0;
-			}
-
-
-			// on verifie le type  du fichier
-			if($imageFileType != "jpg" && $imageFileType != "png" && $imageFileType != "gif" ) {
-				echo "Seuls les fichiers JPG, PNG et GIF sont autorisés.<br>";
-				$uploadOk = 0;
-			}
-
-			//on enregister les images chargées dans un dossier"uploads"
-			if ($uploadOk == 0) {
-				echo "Le fichier n'a pas été uploadé.<br>";
-			} 
-			else {
-				if (move_uploaded_file($_FILES["file"]["tmp_name"], $target_file)) {
-					echo "Le fichier ". htmlspecialchars(basename( $_FILES["file"]["name"])). " a été uploadé.<br>";
-				} 
-				else {
-					echo "Une erreur est survenue lors de l'upload du fichier.<br>";
-				}
-    		}
-
-             // on affiche  toutes les images présentes dans le dossier "uploads"
-            if ($dossier = opendir('img_ajout/')) {
-                while (false !== ($entry = readdir($dossier))) {
-                    if ($entry != "." && $entry != "..") {
-                        echo "<img src='img_ajout/" . $entry . "'><br>";
-                    }
-                }
-                closedir($dossier);
-            }
-		}
-
-		
-
-
-
-    ?>
+    
 
 
 
