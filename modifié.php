@@ -47,7 +47,7 @@
                 echo "<CENTER><h2> Vous n'avez pas modifier vos informations. </h2></CENTER>";
                 header('Refresh: 3 ; modif_info.php');
             }
-           
+            $conn=null;
         }            
         catch(Exception $e){
             die("Erreur : " . $e->getMessage());
@@ -78,6 +78,7 @@
                 echo "<CENTER><h2> Vous n'avez pas modifier vos informations. </h2></CENTER>";
                 header('Refresh: 3 ; modif_info.php');
             }
+            $conn=null;
         }
         catch(Exception $e){
             die("Erreur : " . $e->getMessage());
@@ -105,6 +106,7 @@
                 header('Refresh: 3 ; modif_info.php');
                 }
             }
+            $conn=null;
         }
         catch(Exception $e){
         die("Erreur : " . $e->getMessage());

@@ -22,11 +22,19 @@
     <main>
  
  <?php
+ 	function valider_donnees($donnees){
+		$donnees = trim($donnees);
+		$donnees = stripslashes($donnees);
+		$donnees = htmlspecialchars($donnees);
+		return($donnees);
+	}
+
     //Inscription
     if(isset($_POST["S'inscrire"])){
         try{
             require("database.php");
             $email=$_POST["email"];
+            $email = valider_donnees($email);
             $requeteSQL = "SELECT * FROM compte WHERE Mail = '$email'" ;
             $requete=$conn->prepare($requeteSQL);
             $requete->execute();
@@ -40,8 +48,9 @@
             {
                 if($_POST['mdp']==$_POST['mdp2']){
                     $nom=$_POST['nom'];
+                    $nom = valider_donnees($nom);
                     $prenom = $_POST['prenom'];
-                    $email=$_POST['email'];
+                    $prenom = valider_donnees($prenom);
                     $MotDePasse=$_POST['mdp'];
                     $req=$conn->prepare("INSERT INTO compte(Id,Nom,Prenom,Mail,MDP) VALUES (?,?,?,?,?)");
                     $req->execute(array(NULL,$nom,$prenom,$email,$MotDePasse));
@@ -53,6 +62,7 @@
                         header('Refresh: 3;connexion.php?mdp=Mots de passe différents');
                     }   
             }
+            $conn=null;
         }
                       
         catch(Exception $e){
@@ -65,6 +75,7 @@
         try{
             require("database.php");
             $email=$_POST["Mail"];
+            $email = valider_donnees($email);
             $requeteSQL = "SELECT * FROM compte WHERE Mail = '$email'" ;
             $requete=$conn->prepare($requeteSQL);
             $requete->execute();
@@ -89,16 +100,18 @@
                     header('Refresh: 3 ; connexion.php?Mauvais Identifiants');
                 }
             }
+            $conn=null;
         }
         catch(Exception $e){
             die("Erreur : " . $e->getMessage());
         }
     }
-
+    //Mot de passe oublié
     if(isset($_POST["Forgot"])){
         try{
             require("database.php");
             $email_test=$_POST["Mail"];
+            $email_test = valider_donnees($email_test);
             if($_POST["New_mdp1"] == $_POST["New_mdp2"]){
                 $Ex_mdp=$_POST["Ex_mdp"];
                 $requeteSQL = "SELECT * FROM compte WHERE (Mail = '$email_test') AND (MDP='$Ex_mdp')" ;
@@ -121,6 +134,7 @@
             echo "<CENTER><h2> Mots de passes différents </h2></CENTER>";
             header('Refresh: 3 ; mdp_oublie.php');
             }
+            $conn=null;
         }
         catch(Exception $e){
         die("Erreur : " . $e->getMessage());
