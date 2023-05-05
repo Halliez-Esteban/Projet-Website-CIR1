@@ -7,6 +7,8 @@
     <title>Cardio</title>
     <link rel="stylesheet" href="animation.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="connexion.css">
+
 
     <script src="https://kit.fontawesome.com/60f13ba714.js" crossorigin="anonymous"></script>
 </head>
@@ -40,10 +42,32 @@ function fact_header(){
             <a href="#"><img src="image_acc/linkedin.png" alt="fa-linkedin-in" width="20" height="20"></a>
     
         </div>
+        <?php
+            if(isset($_SESSION["authentifie"])){
+                ?>
+                <div id="connexion" class="connecte" href="connexion.php">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div class="profl group">
+                    <a href="profil.php">Profil</a>
+                    <div class="group">
+                        <form name="deconnexion" action="inscription.php" method="POST">
+                        <input type="Submit" name="Déconnexion" class="button" value="Déconnexion">;
+                        </form>
+                    </div>
+                </div>
 
-        <a id="connexion" href="connexion.php">
-            <i class="fa-solid fa-user"></i>
-        </a>
+                <?php
+            }
+            else{
+                ?>
+                <a id="connexion" href="connexion.php">
+                <i class="fa-solid fa-user"></i>
+                </a>
+                <?php
+            }
+        ?>
+
     </header>
 
     <?php

@@ -38,11 +38,33 @@
             <a href="#"><img src="image_acc/instagram.png" alt="fa-instagram" width="20" height="20"></a>
     
             <a href="#"><img src="image_acc/linkedin.png" alt="fa-linkedin-in" width="20" height="20"></a>
-    
-        </div>
-        <a id="connexion" href="connexion.php">
-            <i class="fa-solid fa-user"></i>
-        </a>
+		</div>
+			<?php
+            if(isset($_SESSION["authentifie"])){
+                ?>
+                <div id="connexion" class="connecte" href="connexion.php">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div class="profl group">
+                    <a href="profil.php">Profil</a>
+                    <div class="group">
+                        <form name="deconnexion" action="inscription.php" method="POST">
+                        <input type="Submit" name="Déconnexion" class="button" value="Déconnexion">;
+                        </form>
+                    </div>
+                </div>
+
+                <?php
+            }
+            else{
+                ?>
+                <a id="connexion" href="connexion.php">
+                <i class="fa-solid fa-user"></i>
+                </a>
+                <?php
+            }
+        ?>
+
     </header>
 	
 	<nav>

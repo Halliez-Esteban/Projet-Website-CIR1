@@ -30,9 +30,14 @@ a.pages:hover{
   background:linear-gradient(to top, rgb(115, 115, 115) ,rgb(190, 190, 190), rgb(234, 234, 234),white);
 }
 
-a#connexion:hover{
+#connexion:hover{
   background:linear-gradient(to top, rgb(115, 115, 115) ,rgb(190, 190, 190), rgb(234, 234, 234),white);
   color: var(--color3);
+}
+
+#connexion.connecte:hover{
+  background:linear-gradient(to top, rgb(115, 115, 115) ,rgb(190, 190, 190), rgb(234, 234, 234),white);
+  color: rgb(30, 164, 0);
 }
 
 
@@ -74,7 +79,7 @@ a#connexion:hover{
   animation-duration: .2s;
 }
 
-#connexion:hover{
+a#connexion:hover{
   animation-name: shake_mais_un_peu_moins;
   animation-duration: .2s;
 }

@@ -122,7 +122,7 @@ a.pages{ /*Boutons d'acces aux pages*/
     grid-row-start: 1;
 }
 
- a#connexion,a#deconnexion{  /*Bouton connexion différent*/
+ #connexion{  /*Bouton connexion différent*/
     border-radius: 50%;
     width: 30px;
     height: 30px;
@@ -136,6 +136,10 @@ a.pages{ /*Boutons d'acces aux pages*/
     align-items: center;
     justify-content: center;
     background-color: var(--color3);
+}
+
+div .connecte{
+    color: rgb(47, 255, 0);
 }
 
 .share-button{      /*Bouton réseaux sociaux*/
@@ -549,7 +553,7 @@ a.img-accueil img{
     margin-top: auto;
     margin-bottom: auto;
 }
-a#connexion,a#deconnexion{
+#connexion{
     grid-row: 1;
     max-height: 50%;
     margin-top: auto;
@@ -735,10 +739,13 @@ header{
 /*----------------------------  Header  ----------------------------*/
 /*------------------------------------------------------------------*/
    
-a#connexion,a#deconnexion{
+#connexion{
     width: 50px;
     height: 50px;
     font-size: 25px;
+}
+div#connexion.connecte{
+    color: rgb(40, 217, 0);
 }
 
 .share-button{      /*Bouton réseaux sociaux*/
