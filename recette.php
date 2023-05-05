@@ -1,3 +1,4 @@
+<?php 	require_once("header_footer.php");?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -129,7 +130,6 @@
 
 
 <?php
-	require_once("header_footer.php");
     echo fact_footer();
 ?>
 </body>

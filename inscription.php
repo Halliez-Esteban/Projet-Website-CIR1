@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
@@ -22,7 +22,6 @@
     <main>
  
  <?php
-    session_start();
     //Inscription
     if(isset($_POST["S'inscrire"])){
         try{

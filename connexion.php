@@ -1,4 +1,3 @@
-<?php session_start(); ?>
 <!DOCTYPE html>
 <html lang="fr">
 
@@ -10,7 +9,6 @@
     <link rel="stylesheet" href="animation.css">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="connexion.css">
-
 
     <script src="https://kit.fontawesome.com/60f13ba714.js" crossorigin="anonymous"></script>
 </head>
@@ -24,6 +22,7 @@
         <main>
         <?php
         if(!(isset($_SESSION['Mail'])) || !(isset($_SESSION['authentifie']))){ ?>
+
             <div class="container1">
                 <div class="login-container">
                     <input id="item-1" type="radio" name="item" class="sign-in" checked><label for="item-1" class="item">Se Connecter</label>

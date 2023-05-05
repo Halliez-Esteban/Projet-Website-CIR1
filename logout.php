@@ -21,13 +21,12 @@
 
 <main>
 <?php
-    session_start();
     unset($_SESSION['authentifié']);
     unset($_SESSION['Mail']);
     session_destroy();
+    $conn=NULL;
     echo "<CENTER><h2>Vous avez été déconnecté avec succès .</h2></CENTER>";
     header("Refresh: 3 ; index.php");
-    $conn=NULL;
 ?>
 </main>
 

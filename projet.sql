@@ -42,14 +42,10 @@ CREATE TABLE `compte` (
 INSERT INTO `compte` (`Id`, `Nom`, `Prenom`, `Mail`, `MDP`) VALUES
 (1, 'Halliez', 'Estaban', 'esteban.halliez5@gmail.com', '1234'),
 (2, 'Halliez', 'Estaban', 'esteban.halliez@student.junia.com', 'MotDePasse1'),
-<<<<<<< Updated upstream
 (3, 'Bartkowiak', 'Louis', 'bartkowiak.louis@student.junia.com', 'MotDePasse1'),
 (4, 'Halila', 'Nada', 'nada.halila@student.junia.com', 'Nadahalila1234'),
 (5, 'Halila', 'Nada', 'nada.emily@gmail.com', 'Nadahalila123');
 
-=======
-(3, 'Bartkowiak', 'Louis', 'louis.bartkowiak@student.junia.com', 'MotDePasse1');
->>>>>>> Stashed changes
 
 --
 -- Indexes for dumped tables

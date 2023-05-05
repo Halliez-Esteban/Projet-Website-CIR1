@@ -1,5 +1,5 @@
 <?php 
-session_start(); //Démarrer la session
+    require_once("header_footer.php");
 	if(!isset($_SESSION["authentifie"])){ // si l'utilisateur n'est pas authentifié ou n'est pas admin
 				// => redirection vers la page d'authentification TP5.php
 		header("Location:connexion.php");
@@ -22,7 +22,6 @@ session_start(); //Démarrer la session
 </head>
 <body>
 <?php
-    require_once("header_footer.php");
     echo fact_header();
 ?>
     <main>
