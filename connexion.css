@@ -13,7 +13,7 @@ main a {
     text-decoration: none
 }
 
-.container1 {
+.container1,.container2 {
     width: 100%;
     margin: auto;
     margin-top: 5%;
@@ -23,7 +23,7 @@ main a {
     box-shadow: 0 12px 15px 0 rgba(0, 0, 0, .24), 0 17px 50px 0 rgba(0, 0, 0, .19);
 }
 
-.login-container {
+.login-container,.modif-container {
     width: 100%;
     height: 100%;
     position: absolute;
@@ -59,8 +59,38 @@ main a {
     transition: all .4s linear;
     
 }
+.nom-htm{
+    top: 30%;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    position: absolute;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    transition: all .4s linear;
+}
+.prenom-htm{
+    top: 30%;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    position: absolute;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    transition: all .4s linear;
+}
+.email-htm{
+    top: 30%;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    position: absolute;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    transition: all .4s linear;
+}
 
-.sign-in,.sign-up {/*pour enlever le check point pour les inpute de tupe radio*/
+.sign-in,.sign-up,.nom,.prenom,.email {/*pour enlever le check point pour les inpute de tupe radio*/
     display: none;
     font-weight: bold;
 }
@@ -76,7 +106,7 @@ main a {
     text-transform: uppercase;
 }
 
-.sign-in:checked+.item,.sign-up:checked+.item { /*on selectionne les 2 inpute de type radio 'se connecter' et 'cree un compte' et on leur donne la decoration suivante*/
+.sign-in:checked+.item,.sign-up:checked+.item,.nom:checked+.item,.prenom:checked+.item,.email:checked+.item { /*on selectionne les 2 inpute de type radio 'se connecter' et 'cree un compte' et on leur donne la decoration suivante*/
     color: #fff;
     border-color: #DF00FF;
 }
@@ -122,6 +152,15 @@ main .button {/*text: en majuscule, blanc| curseur: en pointer| arrière plan :e
 }
 
 .sign-up:checked+.item+.form .sign-up-htm {
+    transform: rotate(0);
+}
+.nom:checked+.item+.prenom+.item+.email+.item+.form .nom-htm {
+    transform: rotate(0);
+}
+.prenom:checked+.item+.email+.item+.form .prenom-htm {
+    transform: rotate(0);
+}
+.email:checked+.item+.form .email-htm {
     transform: rotate(0);
 }
 
