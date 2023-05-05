@@ -72,8 +72,7 @@
                 
                 <hr>
                 <label for="file" class="formulaire_recette">Sélectionnez une image à télécharger :</label>
-                <input type="file" name="file" id="file" class="formulaire_recette"><br>
-                <input type="submit" name="submit" value="Charger l'image" class="formulaire_recette">
+                <input type="file" name="file" id="file" class="formulaire_recette"required><br>
             </fieldset>
 
   

@@ -1,5 +1,8 @@
 <?php
 	if(isset($_POST['submit'])) {
+		
+	}
+	if(isset($_POST["Envoyer"])){
 		$target_dir = "img_ajout/";
 		$target_file = $target_dir . basename($_FILES["file"]["name"]);
 		
@@ -39,12 +42,11 @@
 		} else {
 			if (move_uploaded_file($_FILES["file"]["tmp_name"], $target_file)) {
 				echo "Le fichier ". basename( $_FILES["file"]["name"]). " a été téléchargé.";
+				$chemin_image=$target_file;
 			} else {
 				echo "Désolé, une erreur s'est produite lors du téléchargement de votre fichier.";
 			}
 		}
-	}
-	if(isset($_POST["Envoyer"])){
 		try{
 		    require("conn.php");               
 			require_once("connexion.php");

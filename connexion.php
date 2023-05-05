@@ -13,7 +13,7 @@
     <script src="https://kit.fontawesome.com/60f13ba714.js" crossorigin="anonymous"></script>
 </head>
 
-<body>
+<body >
 <?php
     require_once("header_footer.php");
     echo fact_header();
