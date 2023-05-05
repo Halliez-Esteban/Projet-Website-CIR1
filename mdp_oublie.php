@@ -28,7 +28,8 @@
         <div class="form">
             <div class="group">
             <form name="connexion" action="inscription.php" method="POST">
-                <input required pattern="[a-zA-Z0-9.]+@[a-z0-9A-Z.]+" placeholder="Indiquier Adresse Mail" type="text" name="Mail" class="input">
+                <input required pattern="[a-zA-Z0-9.]+@[a-z0-9A-Z.]+" placeholder="Indiquer Adresse Mail" type="text" name="Mail" class="input">
+                <input required placeholder="Ancien Mot de passe" type="password" name="Ex_mdp" class="input" data-type="password">
                 <input required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" placeholder="Nouveau Mot de passe" type="password" name="New_mdp1" class="input" data-type="password">
                 <input required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" placeholder="Confirmer Mot de passe" type="password" name="New_mdp2" class="input" data-type="password">
                 <input type="Submit" class="button" name="Forgot" value="Confirmer">

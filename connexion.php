@@ -23,7 +23,7 @@
 
         <main>
         <?php
-        if(!(isset($_SESSION['Mail']) && $_SESSION['authentifie']==true)){ ?>
+        if(!(isset($_SESSION['Mail'])) || !(isset($_SESSION['authentifie']))){ ?>
             <div class="container1">
                 <div class="login-container">
                     <input id="item-1" type="radio" name="item" class="sign-in" checked><label for="item-1" class="item">Se Connecter</label>
@@ -66,9 +66,15 @@
             </div>
         <?php } 
         else{ ?>
+        <br>
         <div class="group">
             <form name="deconnexion" action="inscription.php" method="POST">
                 <input type="Submit" name="Déconnexion" class="button" value="Déconnexion">;
+            </form>
+        </div>
+        <div class="group">
+            <form name="modification" action="modif_info.php" method="POST">
+                <input type="Submit" name="modification" class="button" value="Modifier mon Profil">;
             </form>
         </div>
         <?php 
