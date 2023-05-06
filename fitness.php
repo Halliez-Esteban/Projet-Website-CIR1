@@ -5,8 +5,21 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fitness</title>
+
+    <!-- A changer !!! -->
+    <?php
+		//Exercice 1 : Question 2
+		
+		if (isset( $_COOKIE['User_Pref'])){ //si le cookie existe (isset)
+			$style=$_COOKIE['User_Pref'];	//on récupère le theme choisi enregistré dans le cookie
+		}
+		else
+			
+			$style="style"; // valeur par défaut
+		?>
+    <link rel="stylesheet" href ="<?php echo $style; ?>.css"/>
     <link rel="stylesheet" href="animation.css">
-    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="stylesheet" href="style.css"> -->
 
     <script src="https://kit.fontawesome.com/60f13ba714.js" crossorigin="anonymous"></script>
 </head>

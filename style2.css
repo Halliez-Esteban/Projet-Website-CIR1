@@ -1,0 +1,856 @@
+:root{
+    --color1 : rgb(0, 0, 13);
+    --color2 : rgb(21, 34, 68);
+    --color3 : rgb(58, 71, 133);
+    --color4 : rgb(107, 111, 206);
+    --color5 : rgb(168, 156, 255);
+    --bleu-violet: rgb(94, 58, 212);
+    --noir-banniere: rgb(5, 7, 21);
+    --bleu-fonce: rgb(68, 41, 154);
+    
+}
+
+/*------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------*/
+/*----------------------------  AFFICHAGE TELEPHONE  ---------------------------*/
+/*------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------*/
+
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  global  ----------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    position: relative;
+}
+    
+header{
+    background-color:#b5abce;
+    display: grid;
+    grid-template-rows: 100px 30px;
+    grid-template-columns: 25vw 10vw 30vw 10vw 25vw;
+    overflow: hidden;
+}
+
+main{
+    position: relative;
+    background-color: #FFFFFF;
+}
+
+footer{
+    background-color:#b5abce;
+    color: black;
+}
+
+
+
+/*------ Quelques ajouts spécifiques pour l'expérience utilisateur ------*/
+
+@media only screen and (max-width: 600px){
+    /*--Désactivation de la barre de scoll sur téléphone--*/
+    ::-webkit-scrollbar{
+        display: none;
+    }
+
+    /* Réduction de la police des boutons du header sur petits écrans*/
+    a.pages{
+        font-size: 12px;
+
+    }
+
+}
+#scrollUp{ /*Bouton pour retourner en haut de page*/
+    display: flex;
+    position: fixed;
+    right: 10px;
+    bottom: 20px;
+    background: var(--color3);
+    border: solid 0.5px var(--color3);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+    z-index: 999;
+}
+/*------------------------------------------------------------------*/
+/*----------------------------  Header  ----------------------------*/
+/*------------------------------------------------------------------*/
+a.img-accueil{ /*Logo accueil*/
+    text-align: center;
+    grid-column: 3/4;
+    grid-row-start: 1;
+    width: auto;
+}
+
+a.img-accueil img{
+    height: 100px;
+}
+
+
+a.pages{ /*Boutons d'acces aux pages*/
+    text-decoration: none;
+    position: relative;
+    height:50px;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 10px;
+    background:whitesmoke;
+    color: black;
+    margin:auto;
+    width: 90%;
+    font-weight: bold;
+}
+
+.page1{
+    grid-column: 1 /2;
+    grid-row-start: 1;
+}
+
+.page2{
+    grid-column: 5 /6;
+    grid-row-start: 1;
+}
+
+ #connexion{  /*Bouton connexion différent*/
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 15px;
+    color: rgb(245, 245, 245);
+    grid-column: 5/6;
+    grid-row-start: 2;
+    max-width: 100%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e0cfee;
+}
+
+div .connecte{
+    color: rgb(47, 255, 0);
+}
+
+.share-button{      /*Bouton réseaux sociaux*/
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    grid-column: 1/3;
+    grid-row: 2/2;
+    background: #e0cfee;
+
+}
+  
+.share-button span{  
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    z-index: -1;
+    opacity: 0;
+    border-radius: 40px;
+}
+      
+      
+.share-button a{  /*Images réseaux sociaux*/
+    flex: 1;
+    font-size: 15px;
+    color: #252525;
+    text-align: center;
+    background-color: inherit;
+    height: auto;
+}
+
+/*------------------------------------------------------------------*/
+/*----------------------------  Footer  ----------------------------*/
+/*------------------------------------------------------------------*/
+footer{
+    padding: 3vh 0;
+}
+
+footer p {
+    line-height:1.6;
+    font-size:14px;
+    color:inherit;
+    text-decoration:none;   
+    opacity:0.6;  
+}
+
+footer p a {
+    color:inherit;
+    text-decoration:none;
+    opacity:0.6;
+}
+
+footer .member{
+   font-weight:bold;
+   font-size:16px;
+   margin-bottom: 5vh;
+}
+
+footer .about{
+    margin-bottom:12px;
+    font-weight:bold;
+    font-size:16px;
+}
+ 
+footer .text {
+    margin-bottom:36px;
+}
+
+footer .social {
+    text-align:center;
+    background-color: #e0cfee;
+    padding: 2vh 0;
+}
+
+footer .social a{
+    width: 36px;
+    height: 36px;
+}
+
+footer img{
+      width:inherit;
+      height:inherit;
+}
+
+
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  Accueil  ---------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+
+/*------------------Les grands cadres entrainements/nutrition------------------*/
+.sujets{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background-color: whitesmoke;
+}
+
+.sujets .blocks{
+    z-index: 1;
+    overflow: hidden;
+    width: 80%;
+    text-align: center;
+    border-radius: 50px;
+    height: 45%;
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 2px 4px 4px rgb(0, 0, 13, 0.4);
+}
+
+.bloc_muscu{
+    background-image:url(image_acc/img_haltere.jpg);
+}
+.bloc_nutri{
+    background-image: url(image_acc/nutri_tartines.jpg);
+}
+
+.sujets .blocks img{
+    width: auto;
+    height: 100%;
+    visibility: hidden;
+}
+
+
+
+/*------------------Titres et liens des grands cadres------------------*/
+ .sujets .blocks ul{
+    margin: auto 0;
+} 
+
+.sujets .blocks h1 , .blocks a{
+    color: white;
+}
+
+.sujets .blocks li{
+    display: block;
+    text-decoration: none;
+    float: left;
+    list-style-type: none;
+    margin: 2vh auto 1vh 0;
+    padding-bottom: 1vh;
+    border-bottom: solid 5px white;
+    width: 80%;
+    text-align: left;
+}
+
+.sujets .blocks li a{
+    display: block;
+    width: auto;
+    margin-left: 3vw;
+    text-decoration: none;
+    font-size: 1.2em;
+    height: 100%;
+}
+
+.sujets .blocks li a i{
+    display: block;
+    float: right;
+}
+
+
+
+
+/*----partie présentation des pages entrainement et nutrition---*/
+
+.pres{
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 8vh 32vh 5vh;
+    color: var(--bleu-violet);
+    text-align: center;
+    margin: 0% 3%;
+}
+
+.pres_nutri{
+    border-top: solid 2px rgb(238, 238, 238);
+}
+
+
+#presentation .image{
+    display: none;
+}
+
+.pres h1{
+    grid-row: 1/2;
+    text-decoration: underline;
+}
+
+.pres p{
+    grid-row: 2/3;
+    font-size: 0.8em;
+}
+
+.pres a{
+    grid-row: 3;
+    text-align: right;
+    margin-right: 5%;
+    text-decoration: none;
+    color: var(--bleu-violet);
+    margin-left: auto;
+}
+
+  
+
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*------------------------------  Entrainement  -------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+#sections{
+	width:100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction:column;
+    justify-content: space-evenly;
+}
+
+.sport{
+    width: 70vw;
+    height: 70vw;
+    margin: 3vh auto;
+    border-radius: 30px;
+    transition: .2s;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 30% 70%;
+    text-decoration: none;
+    text-align: center;
+    box-shadow: 2px 4px 4px rgba(0, 0, 13, 0.4);
+    overflow: scroll;
+}
+
+
+.titre{
+    color: #ffffff;
+    background-color: #d2edee;
+}
+
+.presentation{
+    color: var(--color3);
+}
+
+.sport:hover{
+    transform: scale(1.05);
+    transition: .2s;
+    box-shadow: 5px 10px 10px rgba(0, 0, 13, 0.5);
+}
+
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  Muscu  -----------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+.sujets_muscu{
+    display: grid;
+    height: auto;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,50vw);
+    
+}
+
+a.grp_muscle{
+    width: 30vw;
+    height: 40vw;
+    overflow: hidden;
+    border: solid 2px var(--color3);
+    margin: auto;
+    border-radius: 30px;
+}
+
+.grp_muscle img{
+    width: 100%;
+}
+
+h1.part{
+    text-decoration: underline;
+    font-size: 25px;
+}
+
+#exercices{
+    display: grid;
+    grid-template-rows: repeat(8,auto);
+    margin: 5vw;
+}
+
+#exercices h2{
+    text-decoration: underline;
+    color: var(--color4);
+    margin-bottom: 2vw;
+}
+
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  Fitness  ---------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+h1.catégorie{
+	text-align: center;
+	color:var(--color5) ;
+}
+.article{
+	font-size: 1.1em;
+	margin: auto 3vw;
+	text-align: center;
+
+
+}
+.video{
+	color: var(--color2);
+    width: 60vw;
+    margin: auto;
+}
+
+.video iframe{
+    width: inherit;
+    height: auto;
+    box-shadow:5px 10px 10px rgba(0, 0, 13, 0.5);
+
+}
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  Cardio  ----------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+.pres_cardio{
+    display: grid;
+    grid-template-rows: 8vh auto auto;
+    grid-template-columns: 100%;
+    color: var(--bleu-violet);
+    text-align: center;
+    margin: 5vh 0;
+}
+
+.pres_cardio img{
+    width: 100%;
+    margin: auto;
+}
+
+
+/*------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------*/
+/*----------------------------  AFFICHAGE TABLETTE  ----------------------------*/
+/*------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------*/
+
+
+@media only screen and (min-width: 600px){
+
+#scrollUp{
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    font-size: 1.1em;
+}
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  global  ----------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+/*------------------------------------------------------------------*/
+/*----------------------------  Header  ----------------------------*/
+/*------------------------------------------------------------------*/
+
+header{
+    grid-template-columns: 20vw 18vw 18vw 15vw 9vw 17vw 3vw;
+    grid-template-rows: 100px;
+}
+
+a.img-accueil{ /*Logo accueil*/
+    grid-column: 1 /2;
+    grid-row-start: 1;
+}
+
+a.img-accueil img{
+    height: 100px;
+    width: auto;
+}
+
+
+.page1{
+    grid-column: 2 /3;
+}
+
+.page2{
+    grid-column: 3/4;
+}
+
+.share-button{
+    grid-row: 1/2;
+    grid-column: 6;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+#connexion{
+    grid-row: 1;
+    max-height: 50%;
+    margin-top: auto;
+    margin-bottom: auto;
+    width: fit-content;
+}
+
+
+/*------------------------------------------------------------------*/
+/*----------------------------  Footer  ----------------------------*/
+/*------------------------------------------------------------------*/
+.container{
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+    grid-template-rows: 25vh;
+
+}
+
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  Accueil  ---------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+
+/*------------------Les grands cadres entrainements/nutrition------------------*/
+.sujets{
+    flex-direction: row;
+    height: 50vh;
+}
+
+.sujets .blocks{
+    width: 45%;
+    height: 80%;
+}
+
+/*----partie présentation des pages entrainement et nutrition---*/
+.pres{
+    grid-template-columns: repeat(2, 49vw) 2vw;
+    margin: 0;
+    overflow: hidden;
+}
+
+.pres_muscu h1, .pres_muscu p, .pres_muscu a{
+    grid-column: 2/3;
+}
+
+#presentation .image{
+    display:initial;
+}
+
+.pres_muscu img{
+    grid-column: 1/2;
+    grid-row: 1/4;
+    width: 100%;
+}
+.pres_nutri img{
+    grid-column: 2/3;
+    grid-row: 1/4;
+    width: 100%;
+}
+.pres p{
+    grid-row: 2/3;
+    font-size: 1em;
+    margin: 0 3vw;
+}
+
+
+
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*------------------------------  Entrainement  -------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+#sections{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 50vw;
+}
+
+.sport{
+    width: 30vw;
+    height: 40vw;
+    scrollbar-width: none;
+}
+
+.sport::-webkit-scrollbar{
+    display: none;
+}
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  Muscu  -----------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+.sujets_muscu{
+    grid-template-rows: repeat(2,30vw);
+}
+
+a.grp_muscle{
+    width: 25vw;
+    height: 25vw;
+}
+
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  Cardio  ----------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+.pres_cardio{
+    grid-template-rows: 8vh auto;
+    grid-template-columns: repeat(2, 1fr);
+
+}
+
+.pres_cardio p{
+    grid-column: 1/2
+}
+
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  Fitness  ---------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+div.contenu{
+    display: grid;
+    grid-template-columns: repeat(2, 50vw);
+    grid-template-rows: auto;
+}
+
+.video{
+    width: 40vw;
+    grid-column: 2/3;
+    grid-row: 1/2;
+}
+
+.video iframe{
+    height: 20vw;
+}
+
+
+}
+
+
+
+
+
+
+/*------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------*/
+/*---------------------------  AFFICHAGE ORDINATEUR  ---------------------------*/
+/*------------------------------------------------------------------------------*/
+/*------------------------------------------------------------------------------*/
+
+
+
+@media only screen and (min-width: 1024px) {
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  global  ----------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+    
+header{
+    grid-template-columns: 10vw 15vw 15vw 33vw 10vw 15vw;
+
+}
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  Accueil  ---------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+/*------------------------------------------------------------------*/
+/*----------------------------  Header  ----------------------------*/
+/*------------------------------------------------------------------*/
+   
+#connexion{
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+}
+div#connexion.connecte{
+    color: rgb(40, 217, 0);
+}
+
+.share-button{      /*Bouton réseaux sociaux*/
+    height: 50px;
+    cursor: pointer;
+    transition: .3s linear;
+    width: 80%;
+    margin: auto;
+}   
+      
+.share-button span{  
+    background:white;
+    color:black;
+    line-height: 50px;
+    z-index: 999;
+    transition: .6s linear;
+    opacity: 1;
+}
+      
+      
+.share-button a{  /*Images réseaux sociaux*/
+    font-size: 26px;
+    transform: translateX(-100%);
+    transition: 0.3s linear;
+    background-color: inherit;
+}
+/*------------------------------------------------------------------*/
+/*------------------------------  Main  ----------------------------*/
+/*------------------------------------------------------------------*/
+
+/*------------------Les grands cadres entrainements/nutrition------------------*/
+.sujets{
+    height: 70vh;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.sujets .blocks{
+    position: relative;
+    width: 40%;
+    height: 80%;
+    margin: auto 5%;
+    background-image: none;
+    background-color: var(--bleu-fonce);
+}
+
+
+.sujets .blocks img{
+    visibility: visible;
+    width: 110%;
+    height: auto;
+    position: absolute;
+    left: -5%;
+    top: -5%;
+    transition: .5s;
+}
+
+.sujets .blocks li a{
+    font-size: 1.5em;
+    padding-bottom: 2vh;
+}
+
+
+
+
+/*----partie présentation des pages entrainement et nutrition---*/
+.pres{
+    font-size: 1.2em;
+    grid-template-rows: 12vh 40vh 8vh;
+
+}
+
+.pres p{
+    margin: 0 5vw;
+    font-size: 1.1em;
+}
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*---------------------------------  Muscu  -----------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+
+.sujets_muscu{
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 35vw;
+}
+
+a.grp_muscle{
+    width: 15vw;
+}    
+
+
+
+
+    
+
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*------------------------------  Entrainement  -------------------------------*/
+/*-----------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------*/
+.sport{
+    font-size: 18px;
+}
+}
+

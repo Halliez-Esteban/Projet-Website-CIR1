@@ -1,3 +1,4 @@
+
 <?php 
 	session_start();
 ?>
@@ -93,6 +94,27 @@ function fact_footer(){
                     <a href="#"><img src="image_acc/linkedin.png"></i></a>
                 </div>
             
+        <?php
+		if(!isset($_COOKIE['User_Pref'])){
+		?>
+		<form method="post" action="theme.php">		
+			<label>Choisir votre thème préféré : </label>
+			<select name="Choixtheme">
+				<option value="style">Sombre(par defaut)</option>
+				<option value="style2">Pastel</option>
+			</select>
+			<input type="submit" name="Exo1Envoyer" Value="Envoyer"/>
+		</form>
+		
+		<?php
+		}
+		elseif($_COOKIE['User_Pref']=="style2"){
+			echo"le theme preférer est Pastel";
+		}
+		else{
+			echo"le theme preférer est Sombre";
+		}
+		?>
     </footer>
 <?php
     return;

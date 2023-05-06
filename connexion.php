@@ -6,9 +6,34 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Connexion</title>
+
+    <!-- A changer !!! -->
+    <?php
+		//Exercice 1 : Question 2
+		
+		if (isset( $_COOKIE['User_Pref'])){ //si le cookie existe (isset)
+			$style=$_COOKIE['User_Pref'];	//on récupère le theme choisi enregistré dans le cookie
+		}
+		else
+			
+			$style="style"; // valeur par défaut
+		?>
+	<link rel="stylesheet" href ="<?php echo $style; ?>.css"/>
+    
+    <?php
+		//Exercice 1 : Question 2
+		
+		if (isset( $_COOKIE['conn'])){ //si le cookie existe (isset)
+			$conn=$_COOKIE['conn'];	//on récupère le theme choisi enregistré dans le cookie
+		}
+		else
+			
+			$conn="connexion"; // valeur par défaut
+		?>
+	<link rel="stylesheet" href ="<?php echo $conn; ?>.css"/>
     <link rel="stylesheet" href="animation.css">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="connexion.css">
+    <!-- <link rel="stylesheet" href="style2.css"> -->
+    <!-- <link rel="stylesheet" href="connexion.css">  -->
 
     <script src="https://kit.fontawesome.com/60f13ba714.js" crossorigin="anonymous"></script>
 </head>
@@ -21,8 +46,9 @@
 
         <main>
         <?php
-        if(!(isset($_SESSION['Mail'])) || !(isset($_SESSION['authentifie']))){ ?>
-
+        if(!(isset($_SESSION['Mail'])) || !(isset($_SESSION['authentifie']))){ 
+            setcookie('login_cookie', '1', time() + 3600);
+        ?>
             <div class="container1">
                 <div class="login-container">
                     <input id="item-1" type="radio" name="item" class="sign-in" checked><label for="item-1" class="item">Se Connecter</label>
@@ -82,6 +108,26 @@
 
 <?php
     echo fact_footer();
+    
+    if(!isset($_COOKIE['conn'])){
+    ?>
+    <form method="post" action="theme.php">		
+        <label>Choisir votre thème préféré pour l'affichage de connexion : </label>
+        <select name="Choixthemeconn">
+            <option value="connexion">Sombre(par defaut)</option>
+            <option value="connexion2">Pastel</option>
+        </select>
+        <input type="submit" name="Exo2Envoyer" Value="Envoyer"/>
+    </form>
+    
+    <?php
+    }
+    elseif($_COOKIE['conn']=="connexion2"){
+        echo"le theme preférer pour la connexion est Pastel";
+    }
+    else{
+        echo"le theme preférer pour la connexion est Sombre";
+    }
 ?>
 </body>
 
