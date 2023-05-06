@@ -31,11 +31,11 @@
             <img src="image_acc/accueil.png" alt="accueil" />
         </a>
 
-        <a class="pages page1" href="entrainement.php">
+        <a class="pages" id="page1" href="entrainement.php">
             Entrainement
         </a>
 
-        <a class="pages page2" href="ajou_recette.php">
+        <a class="pages" id="page3" href="ajou_recette.php">
             Ajouter recette
         </a>
 
