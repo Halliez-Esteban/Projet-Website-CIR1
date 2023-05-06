@@ -37,14 +37,15 @@ function fact_header(){
                 ?>
                 <div id="connexion" class="connecte" href="connexion.php">
                     <i class="fa-solid fa-user"></i>
-                </div>
-                <div class="profl group">
+                
+                <div class="cadre_profil">
                     <a href="profil.php">Profil</a>
                     <div class="group">
                         <form name="deconnexion" action="inscription.php" method="POST">
-                        <input type="Submit" name="Déconnexion" class="button" value="Déconnexion">;
+                        <input type="Submit" name="Déconnexion" class="button" value="Déconnexion">
                         </form>
                     </div>
+                </div>
                 </div>
 
                 <?php
@@ -98,7 +99,7 @@ function fact_footer(){
 		if(!isset($_COOKIE['User_Pref'])){
 		?>
 		<form method="post" action="theme.php">		
-			<label>Choisir votre thème préféré : </label>
+			<label>Thème : </label>
 			<select name="Choixtheme">
 				<option value="style">Sombre (par defaut)</option>
 				<option value="style2">Pastel</option>
@@ -111,7 +112,7 @@ function fact_footer(){
 		elseif($_COOKIE['User_Pref']=="style2"){
             ?>
             <form method="post" action="theme.php">		
-                <label>Choisir votre thème préféré : </label>
+                <label>Thème : </label>
                 <select name="Choixtheme">
                     <option value="style2">Pastel (séléctionné)</option>
                     <option value="style">Sombre</option>
@@ -123,7 +124,7 @@ function fact_footer(){
 		else{
 			?>
             <form method="post" action="theme.php">		
-                <label>Choisir votre thème préféré : </label>
+                <label>Thème : </label>
                 <select name="Choixtheme">
                     <option value="style">Sombre (séléctionné)</option>
                     <option value="style2">Pastel</option>

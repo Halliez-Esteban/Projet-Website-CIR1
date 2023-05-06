@@ -7,7 +7,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nutrition</title>
     <?php
-		//Exercice 1 : Question 2
 		
 		if (isset( $_COOKIE['User_Pref'])){ //si le cookie existe (isset)
 			$style=$_COOKIE['User_Pref'];	//on récupère le theme choisi enregistré dans le cookie
@@ -18,7 +17,6 @@
 		?>
     <link rel="stylesheet" href ="<?php echo $style; ?>.css"/>
     <link rel="stylesheet" href="animation.css">
-    <!-- <link rel="stylesheet" href="style.css"> -->
 	<link rel="stylesheet" href="recette.css">
 
 
@@ -54,16 +52,17 @@
 			<?php
             if(isset($_SESSION["authentifie"])){
                 ?>
-                <div id="connexion" class="connecte" href="connexion.php">
+               <div id="connexion" class="connecte" href="connexion.php">
                     <i class="fa-solid fa-user"></i>
-                </div>
-                <div class="profl group">
+                
+                <div class="cadre_profil">
                     <a href="profil.php">Profil</a>
                     <div class="group">
                         <form name="deconnexion" action="inscription.php" method="POST">
-                        <input type="Submit" name="Déconnexion" class="button" value="Déconnexion">;
+                        <input type="Submit" name="Déconnexion" class="button" value="Déconnexion">
                         </form>
                     </div>
+                </div>
                 </div>
 
                 <?php

@@ -40,6 +40,11 @@ a.pages:hover{
   color: rgb(30, 164, 0);
 }
 
+#connexion.connecte:hover .cadre_profil{
+  opacity: 1;
+  z-index: 1;
+}
+
 
 .share-button:hover span{
   transform: translateX(-101%);

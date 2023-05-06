@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Modification effectuée</title>
     <?php
-		//Exercice 1 : Question 2
 		
 		if (isset( $_COOKIE['User_Pref'])){ //si le cookie existe (isset)
 			$style=$_COOKIE['User_Pref'];	//on récupère le theme choisi enregistré dans le cookie

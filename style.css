@@ -755,6 +755,23 @@ div#connexion.connecte{
     color: rgb(40, 217, 0);
 }
 
+.cadre_profil{
+    position: absolute;
+    background-color: rgb(246, 246, 246);
+    /* background:linear-gradient(to top, rgb(150, 150, 150) ,rgb(190, 190, 190), rgb(234, 234, 234),white); */
+    border-radius: 5px;
+    box-shadow: 2px 4px 4px rgb(0, 0, 13, 0.4);
+    width: 8vw;
+    height: fit-content;
+    padding: 10px 2px;
+    left: 76vw;
+    top: 75px;
+    opacity: 0;
+    transition: .2s ease-out;
+
+    font-size: 15px;
+}
+
 .share-button{      /*Bouton réseaux sociaux*/
     height: 50px;
     cursor: pointer;

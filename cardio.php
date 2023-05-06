@@ -7,9 +7,7 @@
     <title>Cardio</title>
 
 
-        <!-- A changer !!! -->
         <?php
-		//Exercice 1 : Question 2
 		
 		if (isset( $_COOKIE['User_Pref'])){ //si le cookie existe (isset)
 			$style=$_COOKIE['User_Pref'];	//on récupère le theme choisi enregistré dans le cookie
@@ -20,7 +18,6 @@
 		?>
     <link rel="stylesheet" href ="<?php echo $style; ?>.css"/>
     <link rel="stylesheet" href="animation.css">
-    <!-- <link rel="stylesheet" href="style2.css"> -->
 
     <script src="https://kit.fontawesome.com/60f13ba714.js" crossorigin="anonymous"></script>
 </head>
