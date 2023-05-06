@@ -100,7 +100,7 @@ function fact_footer(){
 		<form method="post" action="theme.php">		
 			<label>Choisir votre thème préféré : </label>
 			<select name="Choixtheme">
-				<option value="style">Sombre(par defaut)</option>
+				<option value="style">Sombre (par defaut)</option>
 				<option value="style2">Pastel</option>
 			</select>
 			<input type="submit" name="Exo1Envoyer" Value="Envoyer"/>
@@ -109,11 +109,29 @@ function fact_footer(){
 		<?php
 		}
 		elseif($_COOKIE['User_Pref']=="style2"){
-			echo"le theme preférer est Pastel";
-		}
+            ?>
+            <form method="post" action="theme.php">		
+                <label>Choisir votre thème préféré : </label>
+                <select name="Choixtheme">
+                    <option value="style2">Pastel (séléctionné)</option>
+                    <option value="style">Sombre</option>
+                </select>
+                <input type="submit" name="Exo1Envoyer" Value="Envoyer"/>
+            </form>
+            
+            <?php }
 		else{
-			echo"le theme preférer est Sombre";
-		}
+			?>
+            <form method="post" action="theme.php">		
+                <label>Choisir votre thème préféré : </label>
+                <select name="Choixtheme">
+                    <option value="style">Sombre (séléctionné)</option>
+                    <option value="style2">Pastel</option>
+                </select>
+                <input type="submit" name="Exo1Envoyer" Value="Envoyer"/>
+            </form>
+        <?php }
+
 		?>
     </footer>
 <?php
