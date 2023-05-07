@@ -61,7 +61,7 @@
 			$nom = $res['Nom'];
 			echo"<h3>$id_utilisateur avec le nom suivcant : $nom</h3>";
 			//Compléter ICI
-			$req = "INSERT INTO `recette` (`type`, `nom`,`portion`,`minute`,`ingredient`,`preparation`,`difficulte`,`Id_utilisateur`, `Chemin_image`) VALUES (:type, :nom, :portion,:minute,:ingredient,:preparation,:difficulte,:Id_utilisateur,:chemin)";
+			$req = "INSERT INTO `recette` (`Categorie`, `Nom`,`Portion`,`temps_de_preparation`,`Ingredient`,`Preparation`,`difficulte`,`Id_utilisateur`, `Image`) VALUES (:type, :nom, :portion,:minute,:ingredient,:preparation,:difficulte,:Id_utilisateur,:chemin)";
 			$reqPrep =$conn->prepare($req);//Préparer la requete
 
 			$tableaux = array(':type'=> $_POST['type'],

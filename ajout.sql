@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Apr 25, 2023 at 04:01 PM
+-- Generation Time: May 07, 2023 at 11:37 AM
 -- Server version: 5.7.24
 -- PHP Version: 8.0.1
 
@@ -28,17 +28,21 @@ SET time_zone = "+00:00";
 --
 
 CREATE TABLE `recette` (
-  `id` int(11) NOT NULL,
-  `type` int(11) NOT NULL COMMENT '1 pour Entree\r\n2 pour Plat\r\n3 pour Dessert\r\n4 pour Collation',
-  `nom` varchar(100) NOT NULL,
-  `Chemin_image` varchar(100) NOT NULL COMMENT 'chemin vers l''image',
-  `portion` int(11) NOT NULL,
-  `minute` int(11) NOT NULL,
-  `ingredient` text NOT NULL,
-  `preparation` text NOT NULL,
+  `Id` int(11) NOT NULL,
+  `Categorie` int(11) NOT NULL COMMENT '1 pour Entree\r\n2 pour Plat\r\n3 pour Dessert\r\n4 pour Collation',
+  `Nom` varchar(100) NOT NULL,
+  `Image` varchar(100) NOT NULL COMMENT 'chemin vers l''image',
+  `Portion` int(11) NOT NULL,
+  `temps_de_preparation` int(11) NOT NULL,
+  `Ingredient` text NOT NULL,
+  `Preparation` text NOT NULL,
   `difficulte` int(11) NOT NULL COMMENT '1 pour Facile\r\n2 pour Moyen\r\n3 pour Difficile',
   `Id_utilisateur` int(11) NOT NULL COMMENT 'identifiant de l''utilisateur ajoutant la recette'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+--
+-- Dumping data for table `recette`
+--
 
 --
 -- Indexes for dumped tables
@@ -48,7 +52,7 @@ CREATE TABLE `recette` (
 -- Indexes for table `recette`
 --
 ALTER TABLE `recette`
-  ADD PRIMARY KEY (`id`),
+  ADD PRIMARY KEY (`Id`),
   ADD KEY `Id_utilisateur` (`Id_utilisateur`);
 
 --
@@ -59,7 +63,7 @@ ALTER TABLE `recette`
 -- AUTO_INCREMENT for table `recette`
 --
 ALTER TABLE `recette`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+  MODIFY `Id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- Constraints for dumped tables

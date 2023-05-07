@@ -1,30 +1,45 @@
-<?php 
+<?php
 
-function affichage_recette($categorie, $table){
-    try{
+function connexion_data_base($categorie, $table, $id_utilisateur){
+	try{
+		$servername ='localhost'; 
+		$username ='root'; 
+		$password ='root'; 
+		$database ='projet_sem2';
 		
-        $servername ='localhost'; 
-	    $username ='root'; 
-	    $password ='root';
-		$database = 'projet_sem2';
-	
-	    $conn = new PDO("mysql:host=$servername;dbname=$database", $username, $password);
-	    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION); 
-	
+		$conn = new PDO("mysql:host=$servername;dbname=$database", $username, $password);
+		$conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION); 
+		
+		if($id_utilisateur == 0){
+       		$reqPrep= "SELECT * FROM $table WHERE Categorie= $categorie";//La requere SQL: SELECT
+		}
+		else{
+			$reqPrep= "SELECT * FROM $table WHERE Categorie= $categorie AND Id_utilisateur = $id_utilisateur";//La requere SQL: SELECT
+		}
 
-        $reqPrep= "SELECT * FROM $table WHERE Categorie= $categorie";//La requere SQL: SELECT
+
         $req = $conn->prepare($reqPrep);//Préparer la requete
         $req->execute();//Executer la requete
     
         $resultat = $req->fetchALL(PDO::FETCH_ASSOC);//récupération du résultat 
 
+
+	}       
+	catch(Exception $e){
+		die("Erreur : " . $e->getMessage());
+    }
+	return $resultat;
+}
+
+
+function affichage_recette($resultat){
         foreach($resultat as $index){
 			
             echo "<section id=\"recette_complete\">"; //<!--on définit où commence la recette qui est une section de la page-->
 			    echo "<div id=\"pres_recette\">"; //<!--un div qui contient la presentation de la recette-->
 				    echo "<h2 class=\"titre_recette\">$index[Nom]</h2>"; //<!--titre de la recette-->
 
-                    if($index["prise_de_masse"] != 0){
+                    if(isset($index["prise_de_masse"]) && $index["prise_de_masse"] != 0){
 				        echo "<i id=\"symbol_muscu\" class=\"fa-sharp fa-solid fa-dumbbell fa-2x \"></i>"; //<!--icon symbolisant que la recette permet de faire de la prise de masse-->
                     }
 			    echo "</div>";
@@ -83,10 +98,8 @@ function affichage_recette($categorie, $table){
                 
 		    echo "</section>";
         }
-        $conn= NULL;
-    }       
-	catch(Exception $e){
-		die("Erreur : " . $e->getMessage());
-    }
 }
 ?>
+
+
+
