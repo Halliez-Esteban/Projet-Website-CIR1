@@ -2,8 +2,8 @@
 
 #scrollUp:hover{
   background:linear-gradient(to top, rgb(115, 115, 115) ,rgb(190, 190, 190), rgb(234, 234, 234),white);
-  color: var(--bleu-violet);
-  border: solid 0.5px var(--bleu-violet);
+  color: var(--fond-blocs);
+  border: solid 0.5px var(--color3);
 }
 /*------------------------------------------------------------------*/
 /*----------------------------  header  ----------------------------*/

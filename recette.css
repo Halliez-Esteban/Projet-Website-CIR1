@@ -12,7 +12,7 @@
 /*-----------------------------  Navi  -----------------------------*/
 /*------------------------------------------------------------------*/
 nav{ /*on définit la navigation comme une grille*/
-	background-color : var(--noir-banniere);
+	background-color : var(--couleur-banniere);
 	display : grid;
 	grid-template-columns: repeat(4, 1fr);
 	
