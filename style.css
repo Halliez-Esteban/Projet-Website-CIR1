@@ -1,15 +1,3 @@
-/* :root{
-    --color1 : rgb(0, 0, 13);
-    --color2 : rgb(21, 34, 68);
-    --color3 : rgb(58, 71, 133);
-    --color4 : rgb(107, 111, 206);
-    --color5 : rgb(168, 156, 255);
-    --bleu-violet: rgb(94, 58, 212);
-    --noir-banniere: rgb(5, 7, 21);
-    --bleu-fonce: rgb(68, 41, 154);
-    
-} */
-
 /*------------------------------------------------------------------------------*/
 /*------------------------------------------------------------------------------*/
 /*----------------------------  AFFICHAGE TELEPHONE  ---------------------------*/
@@ -785,7 +773,7 @@ div#connexion.connecte{
     display: block;
     border: none;
     border-radius: 25px;
-    background: #DF00FF;
+    background: var(--bouton-connexion);
     margin: 5px auto;
 }
 
@@ -831,7 +819,7 @@ div#connexion.connecte{
     height: 80%;
     margin: auto 5%;
     background-image: none;
-    background-color: var(--bleu-fonce);
+    background-color: var(--fond-blocs);
 }
 
 

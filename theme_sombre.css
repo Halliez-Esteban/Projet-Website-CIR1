@@ -6,10 +6,11 @@
     --color5 : rgb(168, 156, 255);
     --bleu-violet: rgb(94, 58, 212);
     --couleur-banniere: rgb(5, 7, 21);
-    --bleu-fonce: rgb(68, 41, 154);
+    --fond-blocs: rgb(68, 41, 154);
     --couleur_fond : rgb(58, 71, 133);
 
     --police-connexion : rgb(193, 170, 198);
-    
+    --fond-connexion : rgb(5, 7, 21);
+    --bouton-connexion : rgb(223, 0, 255);
     
 }

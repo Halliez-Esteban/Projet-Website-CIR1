@@ -18,6 +18,7 @@
             $style="theme_sombre"; // valeur par défaut
 		?>
 	<link rel="stylesheet" href ="<?php echo $style; ?>.css"/>
+
 	<link rel="stylesheet" href ="connexion.css"/>
     <link rel="stylesheet" href="animation.css">
     <link rel="stylesheet" href="style.css">
@@ -97,25 +98,6 @@
 <?php
     echo fact_footer();
     
-    if(!isset($_COOKIE['conn'])){
-    ?>
-    <form method="post" action="theme.php">		
-        <label>Choisir votre thème préféré pour l'affichage de connexion : </label>
-        <select name="Choixthemeconn">
-            <option value="connexion">Sombre(par defaut)</option>
-            <option value="connexion2">Pastel</option>
-        </select>
-        <input type="submit" name="Exo2Envoyer" Value="Envoyer"/>
-    </form>
-    
-    <?php
-    }
-    elseif($_COOKIE['conn']=="connexion2"){
-        echo"le theme preférer pour la connexion est Pastel";
-    }
-    else{
-        echo"le theme preférer pour la connexion est Sombre";
-    }
 ?>
 </body>
 
