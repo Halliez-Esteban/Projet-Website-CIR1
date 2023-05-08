@@ -9,7 +9,6 @@
 
     <!-- A changer !!! -->
     <?php
-		//Exercice 1 : Question 2
 		
 		if (isset( $_COOKIE['User_Pref'])){ //si le cookie existe (isset)
 			$style=$_COOKIE['User_Pref'];	//on récupère le theme choisi enregistré dans le cookie

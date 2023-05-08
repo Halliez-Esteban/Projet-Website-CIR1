@@ -18,6 +18,7 @@
 		?>
     <link rel="stylesheet" href ="<?php echo $style; ?>.css"/>
     <link rel="stylesheet" href="animation.css">
+    <!-- <link rel="stylesheet" href="style2.css"> -->
 
     <script src="https://kit.fontawesome.com/60f13ba714.js" crossorigin="anonymous"></script>
 </head>
