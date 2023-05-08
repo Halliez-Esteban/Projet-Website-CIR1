@@ -1,8 +1,7 @@
 body {
     margin: 0;
-    color: #C1AAC6;
-    background:rgb(5, 7, 21);
-    /*font-family: 'Montserrat', monospace;*/
+    color: var(--police-connexion);
+    background:var(--fond-connexion);
 }
 *{
     box-sizing: border-box;
@@ -28,7 +27,7 @@ main a {
     height: 100%;
     position: absolute;
     padding: 90px 70px 50px 70px;
-    background:rgb(5, 7, 21);
+    background:var(--fond-connexion);
 }
 .form {
     min-height: 345px;
@@ -108,7 +107,7 @@ main a {
 
 .sign-in:checked+.item,.sign-up:checked+.item,.nom:checked+.item,.prenom:checked+.item,.email:checked+.item { /*on selectionne les 2 inpute de type radio 'se connecter' et 'cree un compte' et on leur donne la decoration suivante*/
     color: #fff;
-    border-color: #DF00FF;
+    border-color: var(--bouton-connexion);
 }
 
 main .button {/*text: en majuscule, blanc| curseur: en pointer| arrière plan :en violet*/
@@ -120,7 +119,7 @@ main .button {/*text: en majuscule, blanc| curseur: en pointer| arrière plan :e
     border: none;
     padding: 15px 20px;
     border-radius: 25px;
-    background: #DF00FF;
+    background: var(--bouton-connexion);
 }
 
 .group {

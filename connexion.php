@@ -15,24 +15,13 @@
 		}
 		else
 			
-			$style="style"; // valeur par défaut
+            $style="theme_sombre"; // valeur par défaut
 		?>
 	<link rel="stylesheet" href ="<?php echo $style; ?>.css"/>
-    
-    <?php
-		//Exercice 1 : Question 2
-		
-		if (isset( $_COOKIE['conn'])){ //si le cookie existe (isset)
-			$conn=$_COOKIE['conn'];	//on récupère le theme choisi enregistré dans le cookie
-		}
-		else
-			
-			$conn="connexion"; // valeur par défaut
-		?>
-	<link rel="stylesheet" href ="<?php echo $conn; ?>.css"/>
+	<link rel="stylesheet" href ="connexion.css"/>
     <link rel="stylesheet" href="animation.css">
-    <!-- <link rel="stylesheet" href="style2.css"> -->
-    <!-- <link rel="stylesheet" href="connexion.css">  -->
+    <link rel="stylesheet" href="style.css">
+
 
     <script src="https://kit.fontawesome.com/60f13ba714.js" crossorigin="anonymous"></script>
 </head>

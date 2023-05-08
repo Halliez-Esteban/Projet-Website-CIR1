@@ -1,15 +1,3 @@
-:root{
---color1 : #00000d;
---color2 : #152244;
---color3 : #3a4785;
---color4 : #6b6fce;
---color5 : #a89cff;
---bleu-violet: #5E3AD4;
---noir-bannière: #050715;
---bleu-foncé: #44299a;
-}
-
-
 @media only screen and (min-width: 1024px) {
 
 #scrollUp:hover{

@@ -13,11 +13,11 @@
 		}
 		else
 			
-			$style="style"; // valeur par défaut
+            $style="theme_sombre"; // valeur par défaut
 		?>
     <link rel="stylesheet" href ="<?php echo $style; ?>.css"/>
     <link rel="stylesheet" href="animation.css">
-    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="style.css">
 	<link rel="stylesheet" href="recette.css">
 
 
