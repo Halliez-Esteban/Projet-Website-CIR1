@@ -55,14 +55,15 @@
                 ?>
                 <div id="connexion" class="connecte" href="connexion.php">
                     <i class="fa-solid fa-user"></i>
-                </div>
-                <div class="profl group">
+                
+                <div class="cadre_profil">
                     <a href="profil.php">Profil</a>
                     <div class="group">
                         <form name="deconnexion" action="inscription.php" method="POST">
-                        <input type="Submit" name="Déconnexion" class="button" value="Déconnexion">;
+                        <input type="Submit" name="Déconnexion" class="button" value="Déconnexion">
                         </form>
                     </div>
+                </div>
                 </div>
 
                 <?php
