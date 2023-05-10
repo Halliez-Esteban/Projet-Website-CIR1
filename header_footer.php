@@ -39,7 +39,7 @@ function fact_header(){
                     <i class="fa-solid fa-user"></i>
                 
                 <div class="cadre_profil">
-                    <a href="profil.php">Profil</a>
+                    <a href="modif_info.php">Profil</a>
                     <div class="group">
                         <form name="deconnexion" action="inscription.php" method="POST">
                         <input type="Submit" name="Déconnexion" class="button" value="Déconnexion">
