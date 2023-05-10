@@ -155,7 +155,7 @@ h2.titre_recette{/*on definit l'emplacement du titre dans la grille et on le cen
 }
 
 #container_ajout_recette {
-    background: rgba(0, 0, 0, .95);
+    background: var(--couleur-banniere);
 	border-radius: 15%;
     box-shadow: 0 12px 15px 0 rgba(0, 0, 0, .24), 0 17px 50px 0 rgba(0, 0, 0, .19);
     color: var(--police-connexion);
