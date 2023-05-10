@@ -156,13 +156,12 @@ h2.titre_recette{/*on definit l'emplacement du titre dans la grille et on le cen
 
 #container_ajout_recette {
     background: var(--couleur-banniere);
-	border-radius: 15%;
+	border-radius: 5%;
     box-shadow: 0 12px 15px 0 rgba(0, 0, 0, .24), 0 17px 50px 0 rgba(0, 0, 0, .19);
     color: var(--police-connexion);
     font-weight: bold;
 	height: 100%;
     margin: 1% auto 1% auto;
-	max-height: 1000px;
     max-width: 525px;
 	padding: 3% 2% 1% 2%;
     position: relative;
@@ -181,6 +180,17 @@ h2.titre_recette{/*on definit l'emplacement du titre dans la grille et on le cen
     padding: 15px 20px;
     text-transform: uppercase;
     width: 50%;
+}
+
+.input_recette{
+    border: none;
+    padding: 15px 20px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, .2);
+    margin: 10px 0;
+    width: 50%;
+    color: var(--police-connexion);
+    display: block;
 }
 
 .recette_text{

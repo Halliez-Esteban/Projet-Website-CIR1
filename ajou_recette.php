@@ -38,46 +38,46 @@
 
         <form  action="ajouter.php" method="post" enctype="multipart/form-data" id="container_ajout_recette">
                 <label>Type :</label><!-- choisie le type de recette-->
-                <input type="radio" name="type" id="entree" value="1" /><label for="entree" required >Entrée</label>
-                <input type="radio" name="type" id="plat" value="2"/><label for="plats" required >Plats</label>
-                <input type="radio" name="type" id="dessert" value="3"/><label for="dessert" required >Dessert</label>
-                <input type="radio" name="type" id="collation" value="4"/><label for="collation" required >Collation</label>
+                <br><br><input type="radio" name="type" id="entree" value="1" /><label for="entree" required >Entrée</label>
+                <br><input type="radio" name="type" id="plat" value="2"/><label for="plats" required >Plats</label>
+                <br><input type="radio" name="type" id="dessert" value="3"/><label for="dessert" required >Dessert</label>
+                <br><input type="radio" name="type" id="collation" value="4"/><label for="collation" required >Collation</label>
 
                 
-                <br><br>
-                <label for="nom"> Nom:</label><!--ecrire le nom du recette -->
-                <input type="text" id="nom" name="nom"  required>
+                <br><br><br>
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" class="input_recette" required>
 
-                <br><br>
+                <br>
                 <label for="nombre">portion(s) par personnes :</label><!--ecrire le nb de portion(s) par personnes-->
-                <input type="number" name="nombre" id="nombre" required />
+                <input type="number" name="nombre" id="nombre" class="input_recette" required />
                 
-                <br><br>
+                <br>
                 <label>Difficulté :</label> <!-- selectionner la difficulté  le type de recette-->
-                <select name="diff" id="diff" required >
-                        <option value="">--Merci de choisir la difficulté--</option>
+                <select name="diff" id="diff" class="input_recette" required >
+                        <option value="">Merci de choisir la difficulté</option>
                         <option value="1">Facile</option>
                         <option value="2">Moyen</option>
                         <option value="3">difficile</option>
                     </select>
 
                 
-                <br><br>
+                <br>
                 <label for="minutes">Temps de préparation (en minutes) :</label><!--entrer le temps de preparation en min-->
-                <input type="number" id="minutes" name="minutes" min="0" required>
-                <br><br>
+                <input type="number" id="minutes" name="minutes" min="0" class="input_recette" required>
+                <br>
                 
                 <label for="Ingredients"> Ingredients:</label><!--à revoir  --> 
                 <br>
-                <textarea name="ingredient" id="ing" rows="3" cols="33" class="recette_text"></textarea>
-                <br><br>
+                <textarea name="ingredient" id="ing" rows="3" cols="33" class="input_recette recette_text"></textarea>
+                <br>
 
                 <label for="Preparation"> Preparation:</label><!--à revoir  -->
                 <br>
-                <textarea name="preparation" id="prep" rows="3" cols="33" class="recette_text"></textarea>
+                <textarea name="preparation" id="prep" rows="3" cols="33" class="input_recette recette_text"></textarea>
 
                 
-                <br><br>
+                <br>
                 <label for="file">Sélectionnez une image à télécharger :</label>
                 <input type="file" name="file" id="file" required><br>
 
