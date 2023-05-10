@@ -1,8 +1,7 @@
 
 <?php 
 	session_start();
-?>
-<?php
+
 function fact_header(){
     ?>
 

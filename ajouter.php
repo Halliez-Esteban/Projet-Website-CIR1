@@ -1,7 +1,5 @@
 <?php
-	if(isset($_POST['submit'])) {
-		
-	}
+
 	if(isset($_POST["Envoyer"])){
 		$target_dir = "img_ajout/";
 		$target_file = $target_dir . basename($_FILES["file"]["name"]);
